@@ -78,7 +78,7 @@ If no supported TTS key is configured, stop and report the missing requirement r
 6. Record Part 2 using the same selected wallet.
 7. Record Part 3 using the same wallet and disclose every backtest assumption.
 8. Review all three videos together for continuity, consistency, and factual accuracy.
-9. Prepare the matching X captions in captions.md.
+9. Prepare the matching X captions in CAPTIONS.md.
 10. Publish each video with its matching content and submit each public URL to the official campaign post.
 
 ## Evidence and privacy
