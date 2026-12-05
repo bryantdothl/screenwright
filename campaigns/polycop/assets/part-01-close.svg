@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07121f"/>
+      <stop offset=".58" stop-color="#0c1c2b"/>
+      <stop offset="1" stop-color="#102a35"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".84" cy=".18" r=".8">
+      <stop offset="0" stop-color="#6effc4" stop-opacity=".20"/>
+      <stop offset="1" stop-color="#6effc4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" fill="none" stroke="#b6ffe2" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <rect width="1920" height="1080" fill="url(#glow)"/>
+  <rect width="1920" height="1080" fill="url(#grid)"/>
+  <rect x="128" y="112" width="1664" height="856" rx="28" fill="none" stroke="#b6ffe2" stroke-opacity=".14" stroke-width="2"/>
+  <rect x="128" y="112" width="8" height="856" rx="4" fill="#70f7c0"/>
+  <text x="190" y="210" fill="#79f8c4" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="8">RESEARCH COMPLETE  /  POLYCOP</text>
+  <text x="190" y="320" fill="#d6e5e4" font-family="Inter,Arial,sans-serif" font-size="26" letter-spacing="4">PART 01 / 03</text>
+  <text x="190" y="470" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="72" font-weight="750">Next: deeper wallet analysis</text>
+  <text x="190" y="552" fill="#c2d4d1" font-family="Inter,Arial,sans-serif" font-size="32">Same shortlist. A closer look at recent activity.</text>
+  <line x1="190" y1="680" x2="760" y2="680" stroke="#70f7c0" stroke-width="3" stroke-opacity=".7"/>
+  <text x="190" y="760" fill="#89a9a5" font-family="Inter,Arial,sans-serif" font-size="23" letter-spacing="3">POLYCOP  ·  WALLET RESEARCH SERIES</text>
+  <text x="190" y="890" fill="#8fa9a6" font-family="Inter,Arial,sans-serif" font-size="20">polycop.fun</text>
+  <circle cx="1570" cy="520" r="184" fill="none" stroke="#70f7c0" stroke-opacity=".16" stroke-width="2"/>
+  <circle cx="1570" cy="520" r="142" fill="none" stroke="#70f7c0" stroke-opacity=".22" stroke-width="2"/>
+  <circle cx="1570" cy="520" r="100" fill="#70f7c0" fill-opacity=".08" stroke="#70f7c0" stroke-opacity=".45" stroke-width="2"/>
+  <text x="1570" y="560" text-anchor="middle" fill="#78f8c5" font-family="Inter,Arial,sans-serif" font-size="112" font-weight="800">P</text>
+</svg>
