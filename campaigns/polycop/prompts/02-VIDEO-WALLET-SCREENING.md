@@ -34,18 +34,18 @@ The purpose is to show the difference between a headline leaderboard metric and 
 ## Voice-over — four separate spoken clips
 
 Clip 1:
-"In part one, I shortlisted this wallet for a closer look. Now I'm checking what sits behind its leaderboard score."
+"Part one shortlisted this wallet. Now I'm checking the activity behind its leaderboard score."
 
 Clip 2:
-"I review the recent twenty trades, including PnL, win rate and slippage."
+"I look at recent 20-trade PnL, win rate and slippage."
 
 Clip 3:
-"Then I inspect its markets, average investment and hedged status where the data is available."
+"Then I review its markets, average investment and hedged status where available."
 
 Clip 4:
-"These details add context to the wallet's activity. They don't tell us what its next trade will do."
+"That adds context, but it cannot tell us what the wallet will do next."
 
-Target 48–56 words total. Measure actual TTS duration before final recording.
+Target 48–56 words total. (This narration is 50 words.) Measure actual TTS duration before final recording.
 
 ## Short on-screen captions
 
