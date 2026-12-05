@@ -1,157 +1,144 @@
 # PART 03/03 — COPY BACKTEST
-## 37–40 second real PolyCop screen-recorded research video
+## Final 60-second production prompt
 
-Read the MASTER PRODUCTION PROMPT and both completed research reports:
+Read and follow the MASTER PRODUCTION PROMPT.
+Read:
 - polycop-production/research/selected-wallet.md
 - polycop-production/research/part-02-wallet-analysis.md
 
-### Continuity — mandatory
+MANDATORY CONTINUITY:
+Use the exact same public wallet address used in Parts 1 and 2. Do not substitute another wallet.
 
-Use the exact same public wallet address carried from Part 1 and Part 2. Do not substitute another address.
+PURPOSE:
+Demonstrate how PolyCop Copy Backtest evaluates historical wallet activity under explicit assumptions. Show the real form, actual settings and actual returned result. This is educational product use, not a live trade or performance promise.
 
-This is the final step of the series:
-1. Part 1 compared two wallets.
-2. Part 2 examined the same shortlisted wallet's recent activity and characteristics.
-3. Part 3 tests that same wallet against historical activity using PolyCop's Copy Backtest.
-
-### Campaign relevance
-
-This video covers Copy-trading Review and Product Tips by demonstrating the historical Copy Backtest, its assumptions and actual returned output. The campaign permits Web alone; Telegram is not required here. Do not show Telegram live-copy execution because this video is specifically about a historical simulation.
-
-### Live product page
-
+PRODUCT PAGE:
 https://polycop.fun/copy-backtest
 
-### Preflight inspection
+CAMPAIGN FIT:
+Copy-trading Review + Product Tips. Telegram is not needed. Do not show live Telegram copy-trading execution in a historical backtest tutorial.
 
-Open the live page and inspect the form and its help text. Verify actual fields, units, defaults, validation and button labels before recording.
+PRE-FLIGHT:
+1. Open the real Copy Backtest page in Playwright.
+2. Inspect live form labels, units, defaults, tooltips and validation.
+3. Confirm the button is a historical simulation action.
+4. Confirm the exact target wallet address matches selected-wallet.md.
+5. Capture screenshots of form and actual result.
+6. Record UTC timestamp.
+7. If the UI requires personal wallet connection, signing or live execution, stop.
+8. Do not assume every research-time field is still available.
 
-The page has shown controls such as:
+CONTROLS TO VERIFY, ONLY IF PRESENT:
 - Target Wallet Address
 - Initial Capital
 - Copy Percentage (%)
 - Slippage Loss (%)
-- Max Price and Min Price
-- Max Tx Amount ($) and Min Tx Amount ($)
+- Max Price
+- Min Price
+- Max Tx Amount ($)
+- Min Tx Amount ($)
 - Max per Yes/No (Market Token)
 - Global Max Active Capital ($)
 - Allowed Categories
-- Blacklist and Whitelist
+- Blacklist
+- Whitelist
 - Recent N Transactions
 - Run Simulated Copy
 
-Only demonstrate fields actually present in the live UI.
-
-### Test assumptions
-
-Use a small, clearly disclosed illustrative simulation setup, but treat all values as assumptions, not recommendations or optimized settings.
-
-You may begin by testing an example such as:
+TEST ASSUMPTIONS:
+An illustrative example may be considered:
 - Initial Capital: $1,000
 - Copy Percentage: 10%
 - Slippage Loss: 1%
 
-Before using those values:
-- verify the unit and expected format on the actual form
-- confirm the form accepts them
-- do not assume percentage entry conventions
-- leave advanced controls at their true defaults unless there is a documented reason to change them
-- disclose every changed setting and every important default that affects the result
+These values are not recommendations. Before entering:
+- verify units and accepted format in the live UI;
+- confirm validation;
+- record every changed setting;
+- record relevant defaults;
+- leave advanced controls unchanged unless their meaning is understood;
+- do not force values into fields whose format is unclear.
 
-If any field's meaning or format is unclear, do not force an input. Use a simpler valid configuration or stop and document the blocker.
+If the example values are rejected or unclear, use a simpler valid setup or stop and document the blocker. Never alter inputs just to produce an attractive outcome.
 
-### Actual simulation output
+ACTUAL RESULT:
+Run only the verified historical Run Simulated Copy action. Wait for the real result. Capture unaltered screenshot and record exact result labels/values, all assumptions, filters, limits and UTC snapshot time. Never fabricate a PnL card, chart, result or equity curve.
 
-Run the actual `Run Simulated Copy` action only after confirming it is the historical simulator.
+If the simulation takes too long:
+- run it ahead of filming to capture the real result;
+- record the actual form setup and actual button interaction;
+- show the genuine result screenshot from the same run and same settings in a later scene;
+- do not create a recreated dashboard or replace missing result with illustrative output.
 
-Wait for the real result. Save an actual screenshot from the returned PolyCop result screen and record:
-- exact target wallet address
-- initial capital and currency
-- copy percentage
-- slippage assumption
-- transaction and price limits
-- exposure caps
-- category filters and blacklist/whitelist settings
-- recent transaction window
-- exact output labels and values
-- data snapshot timestamp in UTC
-- any errors or caveats
-
-Do not create a mock PnL card, fabricate an equity curve or invent result values.
-
-If the simulation takes longer than the 20–21-second browser demo budget, pre-run the simulation to understand its real output and save evidence. Then, for the video, record the actual form inputs and the genuine Run Simulated Copy interaction. Show the actual returned screenshot from the same wallet and exact same settings in a later scene. It must be an unaltered screenshot captured from PolyCop after the run, not a recreated graphic.
-
-Save the evidence report to:
+Save:
 polycop-production/research/part-03-backtest.md
 
-### Narration and subtitles
+60-SECOND STORYBOARD:
 
-Scene A narration:
-"The same wallet now goes into PolyCop's Copy Backtest. I enter its public address and set the initial capital, copy percentage and slippage assumption shown on screen."
+0–4s — OPENING
+Use campaigns/polycop/assets/part-03-open.svg.
+Text: POLYCOP / COPY BACKTEST / 03 OF 03.
 
-Scene A caption:
-"Same wallet. Defined assumptions."
+4–12s — OPEN THE TOOL
+Navigate to the real https://polycop.fun/copy-backtest page. Show the actual UI and target wallet field.
+Narration:
+"We compared two wallets, then investigated one in detail. Now I'm testing that same shortlisted wallet in PolyCop's Copy Backtest."
+Caption:
+"Same wallet. Historical test."
 
-Scene B narration:
-"I review transaction limits, exposure controls and market filters before running the historical simulation."
+12–24s — CONFIGURATION
+Enter the exact wallet address. Show Initial Capital, Copy Percentage and Slippage Loss. State actual values used only after verified.
+Narration:
+"I enter the same public wallet and define the starting capital, copy percentage and slippage assumption. These are test inputs, not recommended settings."
+Caption:
+"Define the assumptions"
 
-Scene B caption:
-"Check the limits before running"
+24–35s — ADVANCED SETTINGS
+Show available price limits, transaction limits, exposure controls, category filters and blacklist/whitelist only if visible and understood.
+Narration:
+"Before running it, I review the available price and transaction limits, exposure controls and market filters. Each setting can change what the simulation includes."
+Caption:
+"Review limits and filters"
 
-Scene C narration:
-"The returned result belongs to those assumptions; it is not a live return or forecast."
+35–49s — ACTUAL SIMULATION RESULT
+Click verified historical Run Simulated Copy. Wait for actual result. Show genuine returned output, hold it long enough to read. If the real simulation result was captured in advance, show the unaltered screenshot from that exact run/settings.
+Narration:
+"Then I run the historical simulation and inspect the result returned by PolyCop. The numbers need to be read alongside the exact assumptions used."
+Caption:
+"Actual historical simulation"
 
-Scene C caption:
-"Historical simulation, not a forecast"
+49–56s — INTERPRETATION
+Keep actual result visible. State a specific result only if verified and readable. Otherwise give general limitation.
+Narration:
+"Changing capital, copy size, slippage or filters can change the outcome. A backtest is not a live return or a forecast."
+Caption:
+"Historical results are not guarantees"
 
-Do not state a specific outcome in narration unless the actual result is shown and verified. If the result itself is especially important, add one factual sentence to the voice-over only after reading the returned value. Re-time the full script to stay within 40 seconds.
+56–60s — CLOSING
+Use campaigns/polycop/assets/part-03-close.svg.
+Text: POLYCOP WALLET RESEARCH / SERIES COMPLETE.
+Show https://polycop.fun/copy-backtest.
 
-### Screenwright production call
+VOICE:
+Natural English, calm and precise. No promotional claims. Do not state a numerical outcome in narration unless the actual result is visible and verified.
 
-Use `record_presentation_demo` with real `demo.steps`. Use actual UI selectors inspected from the current page. Do not use mock-app, synthetic charts or made-up values.
+SAFETY:
+Never connect a personal wallet, expose keys, sign, deposit, withdraw, transfer or place a live order. Only use the verified historical simulator. If action is ambiguous, stop.
 
-Output:
+SCREENWRIGHT:
+Use real Playwright demo steps and actual supported Screenwright recording tool/schema. No mock-app evidence. Real website is the main visual. Use the actual title/closing SVGs, natural TTS, synchronized short subtitles, SRT, quiet original ambient music with ducking and restrained transitions.
+
+OUTPUT:
 polycop-production/exports/polycop-video-03-copy-backtest.mp4
-
-SRT:
 polycop-production/subtitles/polycop-video-03-copy-backtest.captions.srt
+polycop-production/research/part-03-backtest.md
+polycop-production/screenshots/part-03/
+polycop-production/scripts/polycop-video-03-demo-steps.json
 
-Scenes:
-1. 4.2-second opening card: campaigns/polycop/assets/part-03-open.svg.
-2. Actual website demo scene A, stage.kind="demo", target 20–21 seconds.
-3. Actual result screenshot scene B, stage.kind="image", use the unaltered screenshot captured from the returned PolyCop result. If the result is returned quickly and visibly in the demo, a demo stage may be retained instead.
-4. Demo or result screenshot scene C, caption/narration Scene C, keep the evidence visible.
-5. 4.2-second closing card: campaigns/polycop/assets/part-03-close.svg.
-
-Use the master settings: 1920x1080, OpenAI TTS onyx, restrained transitions, quiet synthesized ambient music with ducking, subtitles and SRT. Keep the output 35–40 seconds.
-
-### Safety and no-live-trading rule
-
-Never connect a personal wallet, enter a private key, sign a transaction, place a live order, deposit funds or transfer assets. Do not click any live-trading action. Only use the verified historical simulation button.
-
-### Campaign proof
-
-The recording must show the actual PolyCop domain, same public wallet as Parts 1–2, the real form fields, the chosen settings and the actual returned result. If the result is not returned or cannot be read, do not claim the video is complete.
-
-### Final QC
-
-- Target total: 37–40 seconds.
-- Same wallet address as Parts 1 and 2.
-- Exact input settings verified against the live page.
-- Actual returned result visible and supported by an evidence screenshot.
-- Narration does not present simulated PnL as live profit.
-- Subtitles match the narration.
-- Music is quiet and ducked under speech.
-- Transitions do not obscure the form or result.
-- 1920x1080, 30 FPS, H.264, AAC verified with ffprobe.
-- Play the complete video before calling it final.
-
-### Output evidence
-
-- research/part-03-backtest.md
-- screenshots/part-03/
-- scripts/polycop-video-03-demo-steps.json
-- exports/polycop-video-03-copy-backtest.mp4
-- subtitles/polycop-video-03-copy-backtest.captions.srt
-
-Use Part 3 caption from campaigns/polycop/CAPTIONS.md. Confirm the video and caption match the actual result. Do not publish automatically.
+QC:
+Target 60 seconds (58–62 only if needed).
+Verify same wallet as Parts 1 and 2.
+Verify exact settings and actual returned output.
+Confirm no simulated result is described as live profit.
+Play full video and verify narration, subtitles, music, transitions, resolution, FPS and codecs.
+Do not publish automatically.
