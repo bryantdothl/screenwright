@@ -31,6 +31,7 @@ The narrative must not reset between videos. Part 2 starts with the wallet short
 
 - Leaderboard: https://polycop.fun/leaderboard
 - Copy Backtest: https://polycop.fun/copy-backtest
+- Official Telegram bot: https://t.me/PolyCop_BOT (@PolyCop_BOT)
 - Product home: https://polycop.fun/
 
 ## Verified interface labels at research time
@@ -39,7 +40,7 @@ The leaderboard has shown these labels: Target Wallet, Score, 14D Trend, All PnL
 
 The Copy Backtest page has shown: Target Wallet Address, Initial Capital, Copy Percentage (%), Slippage Loss (%), Max Price, Min Price, Max Tx Amount ($), Min Tx Amount ($), Max per Yes/No (Market Token), Global Max Active Capital ($), Allowed Categories, Blacklist, Whitelist, Recent N Transactions, and Run Simulated Copy.
 
-Always re-inspect the live UI before recording. Labels and availability can change. Never infer unavailable fields or fabricate values.
+Telegram is optional: use only the exact @PolyCop_BOT public interface when a safe, non-transactional product tip adds value. Do not invent commands or navigate into wallet connection, deposits, live copy setup or trade execution. Always re-inspect the live UI before recording. Labels and availability can change. Never infer unavailable fields or fabricate values.
 
 ## Video standard
 
