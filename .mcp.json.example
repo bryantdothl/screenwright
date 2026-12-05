@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "screenwright": {
+      "command": "node",
+      "args": [
+        "/ABSOLUTE/PATH/TO/bryantdothl/screenwright/src/index.js"
+      ],
+      "env": {
+        "SCREENWRIGHT_TTS_PROVIDER": "openai",
+        "OPENAI_API_KEY": "REPLACE_WITH_YOUR_LOCAL_KEY",
+        "OPENAI_TTS_VOICE": "onyx",
+        "OPENAI_TTS_MODEL": "gpt-4o-mini-tts"
+      }
+    }
+  }
+}
