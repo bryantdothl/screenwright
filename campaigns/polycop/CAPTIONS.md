@@ -1,43 +1,41 @@
 # PolyCop X Captions
 
-These captions are written as three connected research posts, not generic product advertisements. Publish each only after the corresponding screen recording has been completed and checked.
-
-Keep the handle at the opening as requested. Keep the product link and the campaign disclosure in every post.
+Three connected research posts. Publish each only after the matching real-browser recording has been reviewed. The handle opens every caption, each post has a direct product link, and each includes the campaign disclosure required by the brief.
 
 ## Part 1 — Wallet comparison
 
 @PolyCop_Trader
 
-A wallet's All PnL tells me what happened in its own account. It doesn't tell me the whole story of what a follower could have captured.
+A wallet's All PnL tells me what it made. It doesn't tell me what a follower could actually capture.
 
-For this first walkthrough, I put two public wallets side by side on PolyCop and compare All PnL, Copy PnL, win rate, slippage and their recent 20-trade records. The point isn't to crown the highest-ranked wallet. It's to see where the headline numbers agree, where they diverge, and which wallet deserves a closer review.
+I compared two public wallets on PolyCop using Copy PnL, win rate, slippage and the recent 20-trade record. The useful part is the gap between those numbers, not the leaderboard rank on its own.
 
 Leaderboard: https://polycop.fun/leaderboard
 
-Disclosure: This post is part of the PolyCop rewards campaign.
+Disclosure: Part of the PolyCop rewards campaign
 
 ## Part 2 — Deeper wallet screening
 
 @PolyCop_Trader
 
-In the first video, I shortlisted one wallet for a closer look. This is where I move beyond its headline PnL.
+The wallet I shortlisted in part one is worth a closer look, but its headline score isn't enough.
 
-I check the same wallet's recent 20-trade PnL, win rate and slippage, then review its market mix, average investment and hedged status where those fields are available. These details don't predict the next trade, but they help explain the activity behind the leaderboard numbers.
+I checked its recent 20-trade PnL, win rate and slippage, then looked at the markets it trades, average investment and hedged status where PolyCop exposes them. That context helps explain the wallet's activity. It doesn't predict the next trade.
 
 Leaderboard: https://polycop.fun/leaderboard
 
-Disclosure: This post is part of the PolyCop rewards campaign.
+Disclosure: Part of the PolyCop rewards campaign
 
 ## Part 3 — Copy Backtest
 
 @PolyCop_Trader
 
-The wallet from the first two walkthroughs now goes into PolyCop's Copy Backtest.
+After the leaderboard review, I ran the same wallet through PolyCop's Copy Backtest.
 
-I use the assumptions shown in the recording — starting capital, copy percentage, slippage and any filters applied — then review the simulation's actual output. The result is tied to that wallet, that historical data and those settings. It isn't a live trading return, and it doesn't tell us what will happen next.
+The recording shows the exact inputs and the historical result returned under those settings. I kept the target wallet consistent and made the assumptions visible, because capital, copy percentage, slippage and filters all affect how the output should be read. This is a historical simulation, not a live return or a forecast.
 
 Copy Backtest: https://polycop.fun/copy-backtest
 
-Disclosure: This post is part of the PolyCop rewards campaign.
+Disclosure: Part of the PolyCop rewards campaign
 
-Before publishing Part 3, add one factual sentence after the second paragraph if the result is meaningful, using the exact output shown by PolyCop, for example: "Under these settings, the simulation returned [exact displayed result]." Do not leave the placeholder in the published post, and do not omit the settings needed to interpret the result.
+Before publishing Part 3, add the exact displayed simulation result and its key settings when they materially help the reader interpret the output. Do not invent, round creatively, or omit assumptions. Never publish a placeholder.
