@@ -1,59 +1,71 @@
-# Run the PolyCop Three-Video Production
+# RUN THE FINAL POLYCOP 60-SECOND VIDEO SERIES
 
-This is the single local run order for Claude Code. Run from the root of the user's local clone of `bryantdothl/screenwright`.
+Run this from the root of the user's local clone of bryantdothl/screenwright.
 
-## Before starting
+## 0. Read first
+Read the full:
+- campaigns/polycop/prompts/00-MASTER-PRODUCTION.md
+- campaigns/polycop/prompts/01-VIDEO-WALLET-COMPARISON.md
+- campaigns/polycop/prompts/02-VIDEO-WALLET-SCREENING.md
+- campaigns/polycop/prompts/03-VIDEO-COPY-BACKTEST.md
+- campaigns/polycop/CAPTIONS.md
+- campaigns/polycop/README.md
 
-1. Sync the local clone with the user's fork's `main` branch. Inspect local changes first; never discard uncommitted work.
-2. Install dependencies and Chromium only if not already installed.
-3. Run the Screenwright test suite.
-4. Verify the project-scoped Screenwright MCP is connected.
-5. Verify local OpenAI TTS configuration without printing the secret.
-6. Produce and listen to a short TTS smoke test.
-7. Verify FFmpeg and ffprobe are available.
+## 1. Preflight
+1. Inspect local git status; preserve uncommitted user work.
+2. Fetch/pull latest main only after reviewing local changes.
+3. Inspect Screenwright source and exact MCP schema.
+4. Install dependencies only if needed.
+5. Verify Playwright and Chromium.
+6. Verify project-scoped Screenwright MCP connection.
+7. Verify OpenAI TTS key exists without printing its value.
+8. Generate and listen to a TTS smoke test.
+9. Verify FFmpeg and ffprobe.
+10. Confirm the PolyCop pages load in real browser.
 
-## Campaign brief and product-surface checks
+## 2. Sequential production
+Do not run videos in parallel.
 
-Read the supplied campaign poster and original written brief. The campaign permits PolyCop Web, Telegram, or both; it does not require Telegram in every video. The Web leaderboard and Copy Backtest are the evidence sources for this three-part series. Optionally show the public @PolyCop_BOT welcome/help menu in Part 2 only if it adds a useful tip and does not require wallet connection. Never perform live trades or expose sensitive Telegram/account data.
+1. Run Part 1 prompt.
+2. Verify actual evidence report and MP4.
+3. Verify selected-wallet.md contains exact address and UTC snapshot.
+4. Run Part 2 with exact same address.
+5. Verify Part 2 MP4 and evidence.
+6. Run Part 3 with exact same address.
+7. Verify actual historical simulation settings/result and MP4.
+8. Review all three videos consecutively for narrative continuity.
 
-## Execute in strict sequence
+## 3. Campaign and Telegram
+The campaign allows PolyCop Web, Telegram or both. Telegram is optional.
+- Part 1: Web leaderboard only.
+- Part 2: optional safe public @PolyCop_BOT help/welcome insert, only if useful.
+- Part 3: Web Copy Backtest only.
+Never connect a wallet, sign, deposit, withdraw, execute live copy trading or place orders.
+Do not invent Telegram commands or capabilities.
 
-1. Read `campaigns/polycop/prompts/00-MASTER-PRODUCTION.md` in full.
-2. Inspect the live PolyCop leaderboard using real Playwright.
-3. Execute `campaigns/polycop/prompts/01-VIDEO-WALLET-COMPARISON.md`.
-4. Verify the MP4 and evidence report. Create `polycop-production/research/selected-wallet.md` with the selected public address.
-5. Execute `campaigns/polycop/prompts/02-VIDEO-WALLET-SCREENING.md` using the exact same address.
-6. Verify the MP4 and evidence report.
-7. Execute `campaigns/polycop/prompts/03-VIDEO-COPY-BACKTEST.md` using the same address and exact historical simulation settings.
-8. Verify the MP4 and evidence report.
-9. Play all three completed videos and review them as a continuous series.
-10. Create `polycop-production/reports/final-quality-control.md`.
+## 4. Non-negotiable production rules
+- Actual PolyCop browser recording is the primary visual.
+- Use Screenwright's real recording tool and current source-supported schema.
+- No mock dashboard, fabricated metrics, stock footage or fake backtest output.
+- Each final video target 60 seconds; acceptable 58–62 seconds only if necessary for natural narration/real evidence.
+- English OpenAI TTS Onyx, if supported/configured.
+- Short synchronized English subtitles, burned in and SRT sidecar.
+- Original subtle ambient music with ducking.
+- Restrained transitions.
+- Same public wallet address across all three parts.
+- No automatic publishing.
 
-## Hard requirements
+## 5. Final delivery report
+For each video report:
+- exact output path and duration;
+- resolution, FPS, video/audio codec;
+- TTS provider/model/voice;
+- music and ducking settings;
+- SRT path;
+- website pages/actions recorded;
+- wallet address and UTC snapshot timestamp;
+- actual data evidence;
+- Part 3 settings and actual result;
+- any blockers or unavailable fields.
 
-- Use Screenwright `record_presentation_demo` with genuine `demo.steps` so the videos show the actual PolyCop website.
-- Do not substitute mock pages, generated dashboard data, stock footage or illustrative result cards.
-- Use the supplied SVG assets only for opening/closing title cards.
-- Each final video must be between 35 and 40 seconds.
-- Every video must have natural English TTS dubbing, short synchronized subtitles, an SRT sidecar, restrained scene transitions and quiet ducked ambient music.
-- Use one identical public wallet address across all three videos.
-- Never invent wallet metrics or backtest outputs.
-- Never connect a personal wallet, sign a transaction or place a live trade.
-- Stop if the live site blocks access or the simulation result cannot be verified.
-- Do not publish or submit to X. Return final MP4s and evidence for user review.
-
-## Final report
-
-For each video record:
-- final file path
-- exact duration
-- dimensions, frame rate and codecs
-- TTS provider and voice
-- background music configuration
-- subtitle path
-- website actions shown
-- wallet address and data snapshot timestamp
-- settings and actual simulation result, for Part 3
-- any limitations or recording issues
-
-Do not claim success until each MP4 has been played fully and checked.
+Play each MP4 fully before marking it complete. If the environment cannot access PolyCop or the recording MCP, stop and report the blocker. Never claim a video exists unless it was rendered and verified.
