@@ -120,7 +120,7 @@ OpenAI TTS requires the local environment key. Use the .mcp.json already ignored
 
 Build each video using five scenes:
 1. Opening card: 4.2 seconds, supplied SVG, no long narration.
-2. Actual PolyCop demo scene A: approximately 20–22 seconds, stage.kind = "demo".
+2. Actual PolyCop demo scene A: approximately 20–21 seconds, stage.kind = "demo".
 3. Actual PolyCop demo scene B: approximately 5 seconds, stage.kind = "demo".
 4. Actual PolyCop demo scene C: approximately 5 seconds, stage.kind = "demo".
 5. Closing card: 4.2 seconds, supplied SVG.
@@ -129,7 +129,7 @@ The first demo scene is stretched to the actual recorded browser-demo duration b
 
 Aim for:
 - opening 4.2s
-- continuous actual website demo 20–22s
+- continuous actual website demo 20–21s
 - two short continuation scenes of approximately 4.2–5.0s each
 - closing 4.2s
 
