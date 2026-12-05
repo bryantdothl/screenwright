@@ -6,36 +6,36 @@ Three connected research posts. Publish each only after the matching real-browse
 
 @PolyCop_Trader
 
-A wallet's All PnL tells me what it made. It doesn't tell me what a follower could actually capture.
+A wallet's All PnL is only one part of its record. On its own, it doesn't show how that performance translates into a copy setup.
 
-I compared two public wallets on PolyCop using Copy PnL, win rate, slippage and the recent 20-trade record. The useful part is the gap between those numbers, not the leaderboard rank on its own.
+In this first walkthrough, I compare two public wallets on PolyCop using All PnL, Copy PnL, win rate, slippage and recent 20-trade performance. I'm looking at the gap between headline profitability and the copy-related metrics before carrying one wallet into a closer review.
 
 Leaderboard: https://polycop.fun/leaderboard
 
-Disclosure: Part of the PolyCop rewards campaign
+Disclosure: This post is part of the PolyCop rewards campaign
 
 ## Part 2 — Deeper wallet screening
 
 @PolyCop_Trader
 
-The wallet I shortlisted in part one is worth a closer look, but its headline score isn't enough.
+The first video left one wallet on the shortlist. Now I'm looking at the activity behind it.
 
-I checked its recent 20-trade PnL, win rate and slippage, then looked at the markets it trades, average investment and hedged status where PolyCop exposes them. That context helps explain the wallet's activity. It doesn't predict the next trade.
+I check the same wallet's recent 20-trade PnL, win rate and slippage, then review the markets it trades, average investment and hedged status where available. That adds context to the leaderboard view and sets up the next step: testing the same wallet under clearly stated assumptions.
 
 Leaderboard: https://polycop.fun/leaderboard
 
-Disclosure: Part of the PolyCop rewards campaign
+Disclosure: This post is part of the PolyCop rewards campaign
 
 ## Part 3 — Copy Backtest
 
 @PolyCop_Trader
 
-After the leaderboard review, I ran the same wallet through PolyCop's Copy Backtest.
+The same wallet from parts one and two now goes into PolyCop's Copy Backtest.
 
-The recording shows the exact inputs and the historical result returned under those settings. I kept the target wallet consistent and made the assumptions visible, because capital, copy percentage, slippage and filters all affect how the output should be read. This is a historical simulation, not a live return or a forecast.
+I show the starting capital, copy percentage, slippage assumption and any filters used, then review the historical simulation result. The output belongs to this wallet, this historical data and these settings. It helps examine a copy setup before acting, but it isn't a live return or a forecast.
 
 Copy Backtest: https://polycop.fun/copy-backtest
 
-Disclosure: Part of the PolyCop rewards campaign
+Disclosure: This post is part of the PolyCop rewards campaign
 
-Before publishing Part 3, add the exact displayed simulation result and its key settings when they materially help the reader interpret the output. Do not invent, round creatively, or omit assumptions. Never publish a placeholder.
+Before publishing Part 3, add the exact displayed simulation result and its key settings if they materially help the reader interpret the output. Do not invent, round creatively, or omit assumptions. Never publish a placeholder.
