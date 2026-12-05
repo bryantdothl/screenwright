@@ -13,6 +13,10 @@ Each submission must:
 
 The supplied campaign brief says artificial views and fake engagement do not count. The same content cross-posted to multiple platforms counts as one entry. No new trades are required.
 
+## Caption style
+
+Write X captions as natural research notes, not generic product advertisements. Do not start with @PolyCop_Trader or place the tag on a separate line. Integrate the tag naturally within the body. Do not use a separate "Disclosure:" label; state campaign participation in an ordinary sentence. Every post still needs a product or referral link and a clear campaign-participation statement, as required by the brief.
+
 ## The three-part editorial sequence
 
 The videos are deliberately connected. Use the same data snapshot and the same shortlisted wallet throughout the sequence.
