@@ -292,3 +292,86 @@ Do not publish automatically. After the user publishes, each individual content 
 Report each video's exact duration, codecs, resolution, FPS, audio, TTS provider, background music settings, SRT path, actual page actions, evidence screenshots, data timestamp, selected wallet continuity and any caveats.
 
 Do not claim that the campaign is guaranteed to win. Do not claim a video is finished unless the MP4 exists and has passed the complete review.
+
+
+## 14. CAMPAIGN BRIEF — SOURCE-OF-TRUTH CHECK
+
+The supplied campaign poster and written brief describe the same Community Insights Campaign:
+- Public prize pool: $1,000.
+- Special Contribution Awards: $1,000–$5,000, discretionary and not guaranteed.
+- Eligible content themes: copy-trading reviews, wallet analysis and product tips.
+- Judging focus: genuine post reach, attracting real users and practical value.
+- Users may use PolyCop Web, the PolyCop Telegram bot, or both.
+- Actual screenshots or recordings of real product use are required.
+- No new trades are required to enter.
+- Publish original public content, include a PolyCop product/referral link, state campaign participation naturally, then reply to the official campaign post with the content URL.
+- Identical content cross-posted to multiple platforms counts as one entry.
+- Artificial views and fake engagement do not count.
+- Deadline shown in supplied brief/poster: 15 December 2026, 23:59 UTC.
+
+Do not promise or imply a prize. Special awards are discretionary and may remain unallocated.
+
+## 15. VERIFIED PRODUCT SURFACE MAP
+
+Use these exact campaign product endpoints:
+- PolyCop Web home / leaderboard: https://polycop.fun/
+- Leaderboard: https://polycop.fun/leaderboard
+- Copy Backtest: https://polycop.fun/copy-backtest
+- Telegram bot: https://t.me/PolyCop_BOT
+
+Research-time leaderboard labels exposed in the public page extraction:
+Target Wallet, Score, 14D Trend, All PnL, PnL Curve, Copy PnL, Win Rate, Slip, PnL Ratio, days, Rec 20 PnL, Rec 20 WR, Rec 20 Slip, Markets, PNL/VOL, Avg Invest and Hedged.
+
+Research-time Copy Backtest labels exposed:
+Target Wallet Address, Initial Capital, Copy Percentage (%), Slippage Loss (%), Max Price, Min Price, Max Tx Amount ($), Min Tx Amount ($), Max per Yes/No (Market Token), Global Max Active Capital ($), Allowed Categories (Crypto, Sports, Weather, Politics, Finance, Other), Blacklist, Whitelist, Recent N Transactions and Run Simulated Copy.
+
+Important: public text extraction does not guarantee that all rows, tooltips, definitions or values are accessible. Re-inspect the live JavaScript UI using a real browser before recording. Treat field names as labels only; do not infer formulas or definitions without the product's own tooltip/help text.
+
+## 16. TELEGRAM BOT — OPTIONAL, NOT REQUIRED FOR EVERY VIDEO
+
+The campaign explicitly allows Web, Telegram, or both. Do not force Telegram footage into all three videos. Use Telegram only when it adds a practical product tip and can be recorded safely.
+
+The public campaign bot link is https://t.me/PolyCop_BOT and the public bot handle is @PolyCop_BOT. Its public Telegram landing page describes Polymarket copy trading, limit-order copying and AFK auto-trade features. This public description is not proof of the exact current in-bot menus or configuration flow.
+
+Safe Telegram recording procedure:
+1. Open the exact campaign bot link and verify the handle is @PolyCop_BOT before interacting. Beware of similarly named bots.
+2. If safe, show the public landing page and the bot's actual welcome or /start menu in a dedicated Telegram Desktop/browser window.
+3. Record only visible, non-sensitive product navigation and help text. If there is a public command/help screen, show it and explain only what is actually displayed.
+4. Do not connect a wallet, export or reveal a private key/seed phrase, deposit/withdraw funds, sign messages, authorize a session, create an active copy strategy, or place a trade.
+5. Do not click any Buy, Sell, Copy, Start Auto Trade, Confirm, Deposit or Withdraw control during this educational campaign recording.
+6. If the bot requires account authentication or wallet connection to proceed, stop at the public landing/welcome screen and continue the video using PolyCop Web.
+7. Hide Telegram usernames, IDs, balances, wallet addresses or chat content belonging to other users.
+8. Do not invent bot commands or claim a menu exists until the current bot UI visibly confirms it.
+
+Recommended placement:
+- Part 1: Web leaderboard only. Telegram is not necessary.
+- Part 2: Optional 2–3 second Telegram public menu/help insert only if it demonstrates a genuine additional product tip and fits without making the video rushed.
+- Part 3: Web Copy Backtest only. Do not switch to live Telegram copy-trading execution; the topic is historical simulation.
+
+If adding Telegram footage, include a brief on-screen label "PolyCop Telegram Bot" and the verified handle @PolyCop_BOT. Do not suggest that a backtest is performed inside Telegram unless the actual bot UI proves that.
+
+## 17. SCREEN RECORDING COVERAGE MATRIX
+
+For each video, record the complete navigation path, not just a static page:
+- browser/app identity and correct PolyCop domain/handle
+- entry page or bot welcome screen
+- exact controls used
+- actual displayed metrics/settings/results
+- one close-up hold long enough for a viewer to read the evidence
+- transition to the next logical step
+
+Do not use cursor circles, zooms, blur or subtitle overlays that obscure metric labels or values. Use cuts or gentle crops only when they preserve context. Show enough browser chrome or URL context to establish that footage comes from the real PolyCop product.
+
+## 18. ACCURACY AND CLAIMS AUDIT
+
+Before rendering, map every spoken factual statement to a visible screen or official PolyCop help page. If no evidence exists, rewrite or remove it.
+
+Specifically:
+- Do not interpret "Slip" as a particular slippage formula unless the tooltip explains it.
+- Do not equate Copy PnL with the return an individual follower would receive.
+- Do not call 20 trades statistically representative.
+- Do not infer a wallet's strategy, risk, hedging intent or market concentration beyond displayed evidence.
+- Do not describe "PNL/VOL" as a specific ratio formula unless documented.
+- Do not call the Copy Backtest output a live return, forecast or guarantee.
+- Do not say Telegram features are active/available for the user's account unless the bot UI confirms them.
+- Do not state that the video attracts users or guarantees campaign reward outcomes.
