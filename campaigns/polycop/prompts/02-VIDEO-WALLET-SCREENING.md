@@ -12,6 +12,12 @@ Use the exact same public wallet address selected in Part 1. Do not choose anoth
 
 The narrative starts where Part 1 ended: one wallet was shortlisted for further investigation. This video examines the activity and characteristics behind that wallet.
 
+### Campaign relevance and optional Telegram insert
+
+This video covers Wallet Analysis and Product Tips. The main evidence is the real leaderboard for the exact Part 1 wallet. The campaign permits PolyCop Web, Telegram, or both. Telegram is optional, not a requirement.
+
+If the official @PolyCop_BOT public welcome/help menu is accessible without wallet connection, a 2–3 second insert may demonstrate where a user begins or finds help. Verify the exact handle at https://t.me/PolyCop_BOT. Do not invent commands or menu options. Do not connect a wallet, deposit funds, configure active copying, or press any trade/confirmation control. If the bot requires authentication, omit Telegram and keep the video entirely on Web.
+
 ### Live product page
 
 https://polycop.fun/leaderboard
@@ -97,6 +103,10 @@ Scenes:
 5. 4.2-second closing card: campaigns/polycop/assets/part-02-close.svg.
 
 Use master prompt settings: 1920x1080, demo-fullscreen, contain fit, real website visible, OpenAI TTS onyx, subtle original ambient background music at low level with ducking, burned captions and SRT. Use Screenwright's built-in restrained scene transitions.
+
+### Campaign proof
+
+The recording must visibly establish the PolyCop website and exact wallet address, then show the actual fields and one evidence-supported characteristic/risk. If Telegram is included, the visible handle must be @PolyCop_BOT and the shown interaction must be non-transactional.
 
 ### Final QC
 
