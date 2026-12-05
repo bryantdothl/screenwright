@@ -8,7 +8,7 @@ Editorial rules:
 - Do not start a caption with the project tag.
 - Do not put the tag on a standalone line.
 - Work @PolyCop_Trader naturally into the body of the caption.
-- Do not use a "Disclosure:" label. Mention campaign participation naturally in a sentence.
+- Mention campaign participation naturally in a sentence within the caption, not as a separate labelled line.
 - Avoid generic promotion, filler, exaggerated claims and unsupported performance conclusions.
 - Do not claim a wallet is profitable to copy or suitable for copying based only on leaderboard figures.
 
