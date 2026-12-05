@@ -75,7 +75,7 @@ Wait for the real result. Save an actual screenshot from the returned PolyCop re
 
 Do not create a mock PnL card, fabricate an equity curve or invent result values.
 
-If the simulation takes longer than the 20–22-second browser demo budget, pre-run the simulation to understand its real output and save evidence. Then, for the video, record the actual form inputs and the genuine Run Simulated Copy interaction. Show the actual returned screenshot from the same wallet and exact same settings in a later scene. It must be an unaltered screenshot captured from PolyCop after the run, not a recreated graphic.
+If the simulation takes longer than the 20–21-second browser demo budget, pre-run the simulation to understand its real output and save evidence. Then, for the video, record the actual form inputs and the genuine Run Simulated Copy interaction. Show the actual returned screenshot from the same wallet and exact same settings in a later scene. It must be an unaltered screenshot captured from PolyCop after the run, not a recreated graphic.
 
 Save the evidence report to:
 polycop-production/research/part-03-backtest.md
@@ -114,7 +114,7 @@ polycop-production/subtitles/polycop-video-03-copy-backtest.captions.srt
 
 Scenes:
 1. 4.2-second opening card: campaigns/polycop/assets/part-03-open.svg.
-2. Actual website demo scene A, stage.kind="demo", target 20–22 seconds.
+2. Actual website demo scene A, stage.kind="demo", target 20–21 seconds.
 3. Actual result screenshot scene B, stage.kind="image", use the unaltered screenshot captured from the returned PolyCop result. If the result is returned quickly and visibly in the demo, a demo stage may be retained instead.
 4. Demo or result screenshot scene C, caption/narration Scene C, keep the evidence visible.
 5. 4.2-second closing card: campaigns/polycop/assets/part-03-close.svg.
