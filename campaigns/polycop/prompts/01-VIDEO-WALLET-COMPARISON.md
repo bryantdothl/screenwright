@@ -1,93 +1,118 @@
 # PART 01/03 — WALLET COMPARISON
+## 38–39 second real PolyCop screen-recorded research video
 
-Use the MASTER PRODUCTION PROMPT first. Create one 30.0-second educational video using the real PolyCop Leaderboard.
+Read campaigns/polycop/prompts/00-MASTER-PRODUCTION.md first. Follow it exactly.
 
-## Editorial role
+### Editorial purpose
 
-This is the opening chapter of the series. Establish the central question: does a wallet's own historical profit tell us what a copy-trader could realistically capture?
+Open the series with the core copy-trading question: does a large All PnL figure tell the whole story? Demonstrate how to compare two public wallets using the same PolyCop leaderboard metrics. Carry one candidate into Part 2 without presenting it as a recommendation.
 
-Do not answer that question with a made-up conclusion. Let the displayed PolyCop metrics provide the evidence.
-
-## Page
+### Live product page
 
 https://polycop.fun/leaderboard
 
-## Research before recording
+### Research and evidence before filming
 
-Inspect the real leaderboard. Select two public wallets with enough visible data to compare. Prefer meaningful differences in the displayed metrics, not simply the two highest scores.
+Use Playwright in the local browser to inspect the live JavaScript-rendered leaderboard. Wait until the wallet rows and actual metrics are visible.
 
-Collect the actual values for both wallets where available:
-- Short wallet address.
-- Score and 14D Trend.
-- All PnL and Copy PnL.
-- Win Rate and Slip.
-- PnL Ratio and days.
-- Rec 20 PnL, Rec 20 WR and Rec 20 Slip.
+Select two public wallets that have enough comparable data. Do not choose them only because they have the largest PnL. Prefer a comparison where All PnL, Copy PnL, Win Rate, Slip or recent 20-trade data illustrate a meaningful difference.
 
-Do not force every column into the video. Select the clearest evidence that fits 30 seconds. Save the full observed values and timestamp to campaigns/polycop local research output. If a field is unavailable, mark it unavailable.
+Capture only fields that the product actually displays:
+- short public wallet address
+- All PnL
+- Copy PnL
+- Win Rate
+- Slip
+- Rec 20 PnL
+- Rec 20 WR
+- Rec 20 Slip
+- optional Score, 14D Trend or PnL Ratio only if useful and visible
 
-Choose one of the two wallets as the candidate to carry into Part 2. Explain why the data makes it worth closer inspection, without calling it the best wallet or recommending a trade. Save its exact public address in the continuity note.
+Save the exact values, UTC timestamp and screenshot references in:
+polycop-production/research/part-01-comparison.md
 
-## Voice-over — four separate spoken clips
+Choose one candidate for deeper review and save its exact public address in:
+polycop-production/research/selected-wallet.md
 
-Clip 1:
-"Lifetime PnL is visible, but it doesn't show what a follower could capture."
+Explain the selection with evidence and note at least one limitation. Do not say it is the best wallet to copy.
 
-Clip 2:
-"I'm comparing two PolyCop wallets on All PnL, Copy PnL, win rate and slippage."
+### Narration and subtitles
 
-Clip 3:
-"Recent 20-trade results add context to the longer record."
+Use three separate narration clips, one per demo scene. Do not read the captions verbatim.
 
-Clip 4:
-"One wallet moves forward for review, not as a copy recommendation or endorsement."
+Scene A narration:
+"A high All PnL catches attention, but it doesn't show what a follower could capture. On PolyCop's leaderboard, I compare two public wallets across All PnL, Copy PnL, Win Rate and Slip, using the same metrics for both so the differences are directly comparable."
 
-Target 48–56 words total. (This narration is 49 words.) Measure actual TTS duration before final recording.
+Scene A caption:
+"Two public wallets. The same comparison."
 
-## Short on-screen captions
+Scene B narration:
+"Then I check recent twenty-trade PnL, win rate and slippage for context."
 
-1. @PolyCop_Trader | WALLET RESEARCH 01/03
-2. All PnL is only part of the picture
-3. Compare copy performance and execution
-4. Check the recent 20 trades
-5. One wallet moves to the next review
+Scene B caption:
+"Recent activity adds another layer"
 
-Keep subtitles short. Do not put the full voice-over paragraph on screen.
+Scene C narration:
+"One wallet moves forward for a closer review, not an automatic copy."
 
-## 30-second screen plan
+Scene C caption:
+"One candidate moves to Part 02"
 
-00:00–00:03 — Show the loaded PolyCop leaderboard. Opening subtitle includes @PolyCop_Trader and 01/03.
+TTS must be OpenAI gpt-4o-mini-tts, voice onyx, speed 1.00–1.03. Measure actual audio durations. If one line is longer than its scene, expand the scene only if the whole video remains under 40 seconds; otherwise revise the wording, never accelerate unnaturally.
 
-00:03–00:08 — Show the actual leaderboard with both selected wallets visible if the viewport allows. Make the wallet addresses distinguishable.
+### Screen recording shot list
 
-00:08–00:14 — Focus Wallet A. Show All PnL, Copy PnL, Win Rate and Slip.
+Build the real browser demo to approximately 20–22 seconds:
+1. Navigate to the actual PolyCop leaderboard. Wait for actual wallet rows and metrics. Do not depend on networkidle if the site uses persistent connections.
+2. Frame both selected wallets in the same table view if they fit legibly.
+3. Hover or focus Wallet A's actual row and show All PnL, Copy PnL, Win Rate and Slip.
+4. Move to Wallet B and show the exact same metrics in the same order.
+5. Scroll only if needed to show Rec 20 PnL, Rec 20 WR and Rec 20 Slip. Do not scroll so fast that labels or values blur.
+6. Return to the chosen candidate's row/address and hold it long enough to identify the wallet.
 
-00:14–00:20 — Focus Wallet B. Show the same metric order and similar framing.
+Use selectors derived from the actual live DOM. If the page structure differs, adapt the steps to what is actually visible. Do not invent a split screen or overlay data that is not in the product.
 
-00:20–00:26 — Show the comparison and explain the observed difference using the actual values. Identify the wallet being carried forward to Part 2.
+### Screenwright production call
 
-00:26–00:30 — Hold the selected wallet row or its detail view. Closing subtitle: "Next: inspect the wallet behind the numbers" and https://polycop.fun/leaderboard.
+Use `record_presentation_demo`, not a slide-only presentation and not a mock app.
 
-If the live UI layout does not fit these shots, adjust the plan to the real page. Do not crop away metric labels or invent a split-screen comparison.
+Output:
+polycop-production/exports/polycop-video-01-wallet-comparison.mp4
 
-## Recording instructions
+SRT:
+polycop-production/subtitles/polycop-video-01-wallet-comparison.captions.srt
 
-Use Screenwright's actual record_tutorial MCP tool after inspecting its schema. Use 1920 × 1080. Prefer the installed Chrome channel only if Playwright can launch it reliably; otherwise use its installed Chromium. Use real Playwright selectors verified against the live DOM. Avoid fixed sleeps when a selector/load-state wait is available.
+Scenes:
+1. 4.2-second opening card using campaigns/polycop/assets/part-01-open.svg.
+2. Real demo scene A, stage.kind="demo", caption/narration Scene A, target 20 seconds.
+3. Real demo scene B, stage.kind="demo", caption/narration Scene B, target 5 seconds.
+4. Real demo scene C, stage.kind="demo", caption/narration Scene C, target 5 seconds.
+5. 4.2-second closing card using campaigns/polycop/assets/part-01-close.svg.
 
-Set burnIn=true. Use caption for the short subtitle and narration for the spoken line. Enable the configured TTS provider. Save a matching SRT.
+The three demo scenes must use the same persistent recorded browser demo. The browser footage remains the central visual. The opening and closing SVGs are editorial cards only.
 
-Do not submit any live trade or connect a wallet.
+Use 1920x1080. Use the master prompt's demo-fullscreen layout, PolyCop editorial palette, OpenAI TTS settings and quiet ducked ambient music. Built-in Screenwright scene transitions should be visible but restrained. Do not add loud music or flashy animation.
 
-## Output
+### Final QC
 
+- Target total: 37–40 seconds.
+- Confirm actual PolyCop footage is visible throughout the main section.
+- Verify both wallet addresses and every displayed value against screenshots.
+- Verify selected wallet address is in selected-wallet.md for Part 2.
+- Check narration is natural and not clipped.
+- Check subtitle timing and music ducking.
+- Verify 1920x1080, 30fps, H.264 and AAC using ffprobe.
+- Play the entire MP4 before marking it final.
+
+### Output evidence
+
+- research/part-01-comparison.md
+- research/selected-wallet.md
+- screenshots/part-01/
+- scripts/polycop-video-01-demo-steps.json
 - exports/polycop-video-01-wallet-comparison.mp4
 - subtitles/polycop-video-01-wallet-comparison.captions.srt
-- research/polycop-video-01-wallet-comparison.md
-- screenshots/part-01/
-- scripts/polycop-video-01-recording-steps.json
 
-The report must state the exact selected wallet address to carry into Part 2, actual visible values, UTC timestamp and caveats.
+### Caption
 
-## Final X caption
-
-Use the Part 1 caption from campaigns/polycop/CAPTIONS.md. Do not post until the real comparison has been recorded and the caption accurately describes the finished video.
+Use Part 1 from campaigns/polycop/CAPTIONS.md. Verify it describes the actual wallets and recording. Do not publish automatically.
