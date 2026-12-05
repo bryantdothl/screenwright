@@ -1,66 +1,97 @@
 # PolyCop X Captions — Evidence-Ready Drafts
 
-These captions are designed as three distinct, connected submissions for the PolyCop rewards campaign. They must be completed with values from the actual PolyCop session before publication. Square-bracket fields are evidence slots, not text to publish.
+These are three distinct, connected submissions for the PolyCop rewards campaign. Publish each only after its real-browser recording has been reviewed and every statement matches the footage and evidence.
 
-## Part 1 — Wallet comparison and shortlist
+The campaign brief requires original public content, a PolyCop product link or referral link, a clear statement of participation in the rewards campaign, actual screenshots or recordings of product use, and a reply to the official campaign post with the published content URL. The captions integrate campaign participation into the editorial context; they do not use a detached disclosure line.
 
-All PnL alone doesn't tell me whether a wallet is worth putting on a copy-trading shortlist.
+The square-bracket fields below are evidence slots. Replace them with values from the actual PolyCop session before publishing. Never post the placeholders.
 
-For my first PolyCop rewards-campaign submission, I compared [Wallet A short address] with [Wallet B short address] using the @PolyCop_Trader leaderboard. Wallet A showed [All PnL], [Copy PnL], [Win Rate] and [Slip]; Wallet B showed [All PnL], [Copy PnL], [Win Rate] and [Slip]. I then checked Rec 20 PnL, Rec 20 WR and Rec 20 Slip to see whether the recent record supported the headline numbers.
+## Part 1 — Wallet comparison
 
-The main difference was [specific observation supported by the figures]. I carried [selected wallet short address] into the next review because [evidence-based reason]. The point is not to pick the biggest PnL; it is to identify what the figures show, where they disagree and what still needs checking.
+All PnL alone doesn't tell me whether a wallet deserves a place on a copy-trading shortlist.
 
-Data snapshot: [date and time, UTC].
+For my first PolyCop rewards-campaign submission, I compared two public wallets using the @PolyCop_Trader leaderboard.
+
+Wallet A ([short address]): All PnL [value], Copy PnL [value], Win Rate [value] and Slip [value].
+
+Wallet B ([short address]): All PnL [value], Copy PnL [value], Win Rate [value] and Slip [value].
+
+I also checked Rec 20 PnL, Rec 20 WR and Rec 20 Slip to see whether recent activity supports the longer-term performance.
+
+The key difference was [specific finding from the actual data]. I shortlisted [wallet address] for further analysis because [evidence-based reason], while the main concern was [observed risk or limitation].
+
+This comparison is about understanding what the numbers actually show, not automatically following the wallet with the highest PnL.
 
 Leaderboard: https://polycop.fun/leaderboard
 
-## Part 2 — Wallet characteristics, strengths and risks
+Data snapshot: [date and time, UTC]
 
-I kept the same wallet from part one: [selected wallet short address]. For the second part of my PolyCop rewards-campaign research, I used the @PolyCop_Trader leaderboard to look beyond its headline performance.
+## Part 2 — Deeper wallet analysis
 
-Its recent 20-trade figures were [Rec 20 PnL], [Rec 20 WR] and [Rec 20 Slip]. The additional fields showed [Markets], [PNL/VOL], [Avg Invest] and [Hedged status], where available. The strongest evidence in this snapshot was [specific characteristic or strength]. The point I would watch most closely was [specific risk or limitation supported by the data].
+Part one narrowed the research down to one wallet. For the second part of my PolyCop rewards-campaign entry, I kept the same address and investigated its trading activity more closely.
 
-This is why I check recent activity alongside the broader record: the leaderboard helps organise the wallet review, but none of these historical metrics can tell me what the wallet will do next or whether another account will get the same execution.
+Using the @PolyCop_Trader leaderboard, I reviewed its latest 20-trade performance:
+
+Rec 20 PnL: [actual value]
+Rec 20 WR: [actual value]
+Rec 20 Slip: [actual value]
+
+I also examined its trading characteristics:
+
+Markets: [actual markets]
+PNL/VOL: [actual value]
+Avg Invest: [actual value]
+Hedged: [actual status]
+
+What stood out was [specific strength supported by the data]. However, [specific risk, inconsistency or limitation] is something worth monitoring.
+
+My main takeaway: screening a wallet shouldn't stop at its lifetime profit. Recent activity, execution characteristics and market exposure all add context before making a copy-trading decision.
 
 Leaderboard: https://polycop.fun/leaderboard
 
-## Part 3 — Copy Backtest, settings and observed result
+## Part 3 — Copy Backtest
 
-The first part compared two wallets. The second examined [selected wallet short address]. To complete this PolyCop rewards-campaign review, I ran that same wallet through the @PolyCop_Trader Copy Backtest.
+After comparing two wallets and examining the shortlisted wallet's trading history, I moved the same address into PolyCop's Copy Backtest.
 
-The test used [initial capital and currency], [copy percentage] and [slippage assumption]. I kept [filters and limits] at [actual values / default] and changed [list only the filters actually changed]. Under those settings, PolyCop returned [exact result fields and values shown on screen]. The result is useful only when read alongside the assumptions: changing capital, copy percentage, slippage or filters can change the simulation.
+For the final part of my PolyCop rewards-campaign entry, I used the @PolyCop_Trader Copy Backtest to test the wallet using the following assumptions:
 
-The main takeaway from this run was [evidence-based interpretation]. The key limitation was [specific limitation visible in the settings or output]. This is a historical simulation, not a live trading return and not a forecast of future performance.
+Target wallet: [same wallet address]
+Initial capital: [actual amount]
+Copy percentage: [actual percentage]
+Slippage assumption: [actual percentage]
+Transaction limits: [actual settings]
+Market filters: [actual settings]
+
+The simulation returned [exact historical PnL], with [other important output fields actually displayed].
+
+Under these assumptions, [specific interpretation of the result]. One important limitation is [specific risk or limitation revealed by the test].
+
+This is why I consider the settings just as important as the wallet itself. A historical simulation can help examine a copy strategy, but it cannot guarantee actual execution or future returns.
 
 Copy Backtest: https://polycop.fun/copy-backtest
 
-## Publication checks — do not publish until complete
+## Before publishing
 
 ### Part 1
-- Replace both wallet short addresses with the actual public wallets shown.
-- Fill All PnL, Copy PnL, Win Rate and Slip for both.
-- Add actual Rec 20 PnL, Rec 20 WR and Rec 20 Slip where available.
-- State the observed difference without turning it into a recommendation.
+- Fill both real public wallet addresses and the exact leaderboard values.
+- Include the recent 20-trade metrics that were actually visible.
+- Explain why the selected wallet moves into Part 2.
+- State one observed risk or limitation.
 - Record the UTC snapshot time.
-- Confirm the video visibly shows the comparison and the wallet carried forward.
+- Attach the actual recording or screenshots.
 
 ### Part 2
-- Confirm the exact wallet address matches Part 1.
-- Fill recent 20-trade metrics and every additional characteristic mentioned.
-- Explain one evidence-supported strength and one evidence-supported risk or limitation.
-- Remove any field that PolyCop does not display for that wallet.
-- Confirm the video demonstrates the actual screening process.
+- Use the exact same wallet address as Part 1.
+- Fill recent performance and trading characteristics only where shown.
+- Explain one evidence-supported strength and one specific risk or limitation.
+- Remove any field not available for this wallet.
+- Attach the actual screening recording or screenshots.
 
 ### Part 3
-- Confirm the exact wallet address matches Parts 1 and 2.
-- State the exact capital, copy percentage, slippage and filters used.
-- Separate defaults from settings that were changed.
-- Insert only the actual simulation output shown by PolyCop.
-- Explain one evidence-based takeaway and one limitation.
-- Confirm the video shows the settings and result.
+- Use the exact same wallet address as Parts 1 and 2.
+- State capital, copy percentage, slippage and all filters changed from defaults.
+- Include only the actual simulation outputs returned by PolyCop.
+- Explain the result and one meaningful limitation.
+- Attach the actual backtest recording or screenshots.
 
-## Campaign submission requirements
-
-Every post must be original and public, include a PolyCop product link or referral link, and make clear within the body that it is part of the PolyCop rewards campaign. Attach actual screenshots or a screen recording of PolyCop use. After publishing, reply to the official campaign post with the content URL.
-
-Do not manufacture figures, use artificial views or fake engagement, or assume that cross-posting the same content counts as multiple entries. The supplied brief says the same content shared across platforms counts as one entry.
+After publishing, reply to the official PolyCop campaign post with each content URL. Do not use artificial views or fake engagement. The brief says identical content cross-posted to multiple platforms counts as one entry.
