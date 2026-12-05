@@ -12,6 +12,10 @@ This is the single local run order for Claude Code. Run from the root of the use
 6. Produce and listen to a short TTS smoke test.
 7. Verify FFmpeg and ffprobe are available.
 
+## Campaign brief and product-surface checks
+
+Read the supplied campaign poster and original written brief. The campaign permits PolyCop Web, Telegram, or both; it does not require Telegram in every video. The Web leaderboard and Copy Backtest are the evidence sources for this three-part series. Optionally show the public @PolyCop_BOT welcome/help menu in Part 2 only if it adds a useful tip and does not require wallet connection. Never perform live trades or expose sensitive Telegram/account data.
+
 ## Execute in strict sequence
 
 1. Read `campaigns/polycop/prompts/00-MASTER-PRODUCTION.md` in full.
