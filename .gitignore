@@ -9,3 +9,14 @@ node_modules/
 *.gif
 out/
 output/
+
+# Local credentials and browser sessions
+.env
+.env.*
+!.env.example
+.secrets/
+.auth/
+
+# Local campaign evidence and production exports
+polycop-production/
+campaigns/polycop/local/
