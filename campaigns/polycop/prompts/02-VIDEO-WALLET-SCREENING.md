@@ -1,128 +1,121 @@
-# PART 02/03 — DEEPER WALLET ANALYSIS
-## 37–40 second real PolyCop screen-recorded research video
+# PART 02/03 — DEEP WALLET ANALYSIS
+## Final 60-second production prompt
 
-Read campaigns/polycop/prompts/00-MASTER-PRODUCTION.md and the completed Part 1 evidence report first.
+Read and follow the MASTER PRODUCTION PROMPT.
+Read the completed:
+- polycop-production/research/selected-wallet.md
+- polycop-production/research/part-01-comparison.md
 
-### Continuity — mandatory
+MANDATORY CONTINUITY:
+Use the exact same public wallet address selected in Part 1. Do not change it. If the file or address is missing, stop.
 
-Read:
-polycop-production/research/selected-wallet.md
+PURPOSE:
+Move beyond the comparison and investigate the same wallet's recent activity, market characteristics, strengths and potential risks. Teach viewers how to interpret visible PolyCop information without overstating what it proves.
 
-Use the exact same public wallet address selected in Part 1. Do not choose another wallet. If the address or Part 1 report is missing, stop and report the missing dependency.
-
-The narrative starts where Part 1 ended: one wallet was shortlisted for further investigation. This video examines the activity and characteristics behind that wallet.
-
-### Campaign relevance and optional Telegram insert
-
-This video covers Wallet Analysis and Product Tips. The main evidence is the real leaderboard for the exact Part 1 wallet. The campaign permits PolyCop Web, Telegram, or both. Telegram is optional, not a requirement.
-
-If the official @PolyCop_BOT public welcome/help menu is accessible without wallet connection, a 2–3 second insert may demonstrate where a user begins or finds help. Verify the exact handle at https://t.me/PolyCop_BOT. Do not invent commands or menu options. Do not connect a wallet, deposit funds, configure active copying, or press any trade/confirmation control. If the bot requires authentication, omit Telegram and keep the video entirely on Web.
-
-### Live product page
-
+WEBSITE:
 https://polycop.fun/leaderboard
 
-### Research focus
+OPTIONAL TELEGRAM:
+https://t.me/PolyCop_BOT
+Only use Telegram if the actual public @PolyCop_BOT welcome/help screen can be shown safely and it adds a practical tip. Telegram is optional under the campaign brief. Do not invent commands or menus.
 
-Open the actual wallet row or available detail view using real UI elements. Do not assume a detail page exists; inspect the current live interface.
+RESEARCH BEFORE RECORDING:
+1. Open the real leaderboard using Playwright.
+2. Locate the exact wallet address from Part 1.
+3. Confirm address matches selected-wallet.md.
+4. Inspect available recent metrics and any wallet detail view.
+5. Review actual tooltips/help text for unfamiliar fields.
+6. Record actual values, UTC timestamp and screenshots.
+7. Identify one evidence-supported characteristic and one potential risk or limitation. Do not infer intent, strategy or risk beyond the data.
+8. Save to polycop-production/research/part-02-wallet-analysis.md.
 
-Review the same wallet's available:
+FIELDS TO INSPECT, ONLY IF PRESENT:
 - Rec 20 PnL
 - Rec 20 WR
 - Rec 20 Slip
-- All PnL and Copy PnL for context
+- All PnL
+- Copy PnL
+- Win Rate
+- Slip
 - Markets
 - PNL/VOL
 - Avg Invest
 - Hedged
-- PnL Curve or recent trade detail only if the live UI actually exposes it
+- PnL Curve or recent trade details if the live UI exposes them.
 
-Read visible tooltips/help text before explaining unfamiliar fields. Preserve the product's original labels. If a field is not available for this wallet, omit it instead of inventing a value.
+Do not claim a 20-trade sample establishes durable performance or predicts the next trade. Do not assign an undocumented meaning to Slip or PNL/VOL.
 
-Identify:
-- one evidence-supported characteristic or strength
-- one evidence-supported risk, inconsistency or limitation
-- what the metrics cannot establish
+60-SECOND STORYBOARD:
 
-A recent 20-trade sample is limited. Do not claim it establishes a durable win rate or predicts the next trade.
+0–4s — OPENING
+Use campaigns/polycop/assets/part-02-open.svg.
+Text: POLYCOP / WALLET DEEP DIVE / 02 OF 03.
 
-Save exact values, UTC timestamp and screenshot references in:
-polycop-production/research/part-02-wallet-analysis.md
+4–12s — CONTINUITY
+Open the actual leaderboard and locate the exact Part 1 wallet. Show its public address.
+Narration:
+"In part one, I shortlisted a wallet for further research. I'm continuing with that exact same address here, so this review follows the same wallet rather than switching to a new example."
+Caption:
+"The same wallet from Part 01"
 
-### Narration and subtitles
+12–25s — RECENT PERFORMANCE
+Show Rec 20 PnL, Rec 20 WR and Rec 20 Slip, then compare to broader fields if useful.
+Narration:
+"First, I review its recent twenty-trade PnL, win rate and slippage, then place that snapshot beside the broader performance figures. Recent activity adds context, but the sample is limited."
+Caption:
+"Recent activity, in context"
 
-Scene A narration:
-"I'm continuing with the exact wallet shortlisted in part one. I check its latest twenty-trade PnL, win rate and slippage, then compare the recent record with the broader leaderboard performance."
+25–39s — TRADING CHARACTERISTICS
+Show Markets, PNL/VOL, Avg Invest and Hedged where they genuinely appear. Use real tooltips if available. Hold readable values.
+Narration:
+"Next, I inspect the markets it trades, PNL to volume, average investment and hedged status where PolyCop provides them. These fields help describe the activity, but their exact meaning should follow the product's own definitions."
+Caption:
+"Markets · PNL/VOL · Avg Invest · Hedged"
 
-Scene A caption:
-"The same wallet. A closer review."
+39–47s — OPTIONAL TELEGRAM PRODUCT TIP
+Only if verified public bot UI is available without wallet connection. Show the actual @PolyCop_BOT handle and public welcome/help menu for 2–4 seconds. Do not show live copy setup or transaction controls.
+Narration, only if the screen supports it:
+"PolyCop also has an official Telegram entry point for users who prefer exploring the bot interface."
+Caption:
+"Official bot · @PolyCop_BOT"
+If not safe/useful, omit this scene and use the time to hold the real web evidence.
 
-Scene B narration:
-"Markets, PNL/VOL, Avg Invest and Hedged add trading context where available."
+47–55s — STRENGTH AND RISK
+Show the actual evidence supporting one characteristic and one potential limitation.
+Narration:
+"The useful question is what the evidence supports, and what remains uncertain. Slippage, changing market exposure or a small recent sample can all limit what another account may reproduce."
+Caption:
+"Strengths need risk context"
 
-Scene B caption:
-"Review its trading characteristics"
+55–60s — CLOSING
+Use campaigns/polycop/assets/part-02-close.svg.
+Text: NEXT — COPY BACKTEST / PART 03 OF 03.
+Show https://polycop.fun/copy-backtest.
 
-Scene C narration:
-"Recent metrics can reveal risks, but they cannot predict the next trade."
+VOICE:
+Natural English documentary/research delivery, no hype. Narration should not read field names like a robotic list. Short subtitles separate from full narration.
 
-Scene C caption:
-"Context, not a forecast"
+TELEGRAM SAFETY:
+- Verify exact @PolyCop_BOT handle.
+- Public welcome/help only.
+- No wallet connection, private keys, signatures, deposits, withdrawals, live copying or trades.
+- Hide other users' personal data.
+- If login/authentication is required, omit Telegram.
 
-Use natural English dubbing, not a commercial read. Short subtitle captions must remain separate from the full narration.
+SCREENWRIGHT:
+Use real Playwright website recording and supported Screenwright recording MCP. Keep the browser footage as main visual. Use opening/closing SVGs only as editorial cards. TTS, captions, SRT, ambient music ducking and restrained transitions must use the actual source-supported schema.
 
-### Screen recording shot list
-
-Use the same wallet address from Part 1 throughout.
-
-Build the real browser demo to approximately 20–21 seconds:
-1. Navigate to the actual leaderboard and locate the selected wallet using its exact public address.
-2. Show the selected address so viewers know the subject is unchanged.
-3. Focus Rec 20 PnL, Rec 20 WR and Rec 20 Slip.
-4. Return to All PnL, Copy PnL, Win Rate and Slip briefly to connect with Part 1.
-5. Inspect Markets, PNL/VOL, Avg Invest and Hedged where these appear for this wallet.
-6. Focus on the evidence-supported characteristic and risk identified in the research note. Do not cover values with graphic overlays.
-
-Do not show fields that are not actually present. Do not switch to a different wallet because a more visually interesting row appears.
-
-### Screenwright production call
-
-Use `record_presentation_demo` with a real PolyCop Playwright demo and the same persistent browser recording across the demo scenes.
-
-Output:
+OUTPUT:
 polycop-production/exports/polycop-video-02-wallet-analysis.mp4
-
-SRT:
 polycop-production/subtitles/polycop-video-02-wallet-analysis.captions.srt
+polycop-production/research/part-02-wallet-analysis.md
+polycop-production/screenshots/part-02/
+polycop-production/scripts/polycop-video-02-demo-steps.json
 
-Scenes:
-1. 4.2-second opening card: campaigns/polycop/assets/part-02-open.svg.
-2. Demo scene A, stage.kind="demo", caption/narration Scene A, target 20 seconds.
-3. Demo scene B, stage.kind="demo", caption/narration Scene B, target 5 seconds.
-4. Demo scene C, stage.kind="demo", caption/narration Scene C, target 5 seconds.
-5. 4.2-second closing card: campaigns/polycop/assets/part-02-close.svg.
-
-Use master prompt settings: 1920x1080, demo-fullscreen, contain fit, real website visible, OpenAI TTS onyx, subtle original ambient background music at low level with ducking, burned captions and SRT. Use Screenwright's built-in restrained scene transitions.
-
-### Campaign proof
-
-The recording must visibly establish the PolyCop website and exact wallet address, then show the actual fields and one evidence-supported characteristic/risk. If Telegram is included, the visible handle must be @PolyCop_BOT and the shown interaction must be non-transactional.
-
-### Final QC
-
-- Target total: 37–40 seconds.
-- Confirm the exact Part 1 wallet address is visible and unchanged.
-- Verify all figures and field names against actual screenshots.
-- Confirm the identified strength and risk are directly supported by the visible data.
-- Confirm the video's final line leads naturally into Part 3: Copy Backtest.
-- Verify narration, subtitles, music levels, MP4 technical metadata and full playback.
-
-### Output evidence
-
-- research/part-02-wallet-analysis.md
-- screenshots/part-02/
-- scripts/polycop-video-02-demo-steps.json
-- exports/polycop-video-02-wallet-analysis.mp4
-- subtitles/polycop-video-02-wallet-analysis.captions.srt
-
-Use Part 2 caption from campaigns/polycop/CAPTIONS.md only after the wording matches the finished video. Do not publish automatically.
+QC:
+Target 60 seconds (58–62 only if needed).
+Verify same address as Part 1.
+Verify all field values and definitions.
+Verify any Telegram insert is genuinely @PolyCop_BOT.
+Check voice, subtitles, music, transitions, MP4 metadata and full playback.
+Do not publish automatically.
