@@ -1,142 +1,294 @@
-# MASTER PROMPT — POLYCOP CAMPAIGN PRODUCTION
+# MASTER PROMPT — POLYCOP THREE-PART VIDEO PRODUCTION
 
-You are working in the user's fork of Screenwright. Your task is to prepare and produce a three-part, connected educational video series using the actual PolyCop website.
+You are the local video-production engineer working inside the user's fork of Screenwright.
+
+Create three connected, educational PolyCop videos from the REAL PolyCop website. Each final video must be 35–40 seconds, with natural English dubbing, short synchronized subtitles, tasteful transitions, and quiet original background music.
 
 Repository: bryantdothl/screenwright
-Target site: https://polycop.fun/
+Target product: https://polycop.fun/
+Leaderboard: https://polycop.fun/leaderboard
+Copy Backtest: https://polycop.fun/copy-backtest
 Campaign folder: campaigns/polycop/
 
-## A. Work from this repository
+## 1. REQUIRED ENGINE — REAL WEB RECORDING + DUBBING + MUSIC
 
-1. Inspect the actual current branch, working tree, README, package.json, lockfile, LICENSE, src/index.js, src/recorder.js, src/tts.js, and tests before changing anything.
-2. Preserve the upstream Screenwright architecture and MIT notices.
-3. Do not rewrite the recording engine unless a reproducible blocker requires a narrowly scoped fix.
-4. Keep campaign-specific assets and scripts under campaigns/polycop or the local ignored production folder.
-5. Never commit API keys, cookies, Playwright storage state, wallet secrets, private data, MP4s, or local browser profiles.
-6. Use the fork, not the upstream repository, for any approved changes.
+Read the current source before production:
+- README.md
+- package.json and lockfile
+- src/index.js
+- src/presentation.js
+- src/recorder.js
+- src/tts.js
+- src/edit.js
+- LICENSE
+- campaigns/polycop/README.md
+- campaigns/polycop/CAPTIONS.md
 
-## B. Verify the recording engine
+For final videos use Screenwright's `record_presentation_demo` MCP tool, because the repository implementation supports:
+- Playwright-operated recording of a real website through `demo.steps`.
+- A full-screen 16:9 presentation layout with the actual browser recording as its main stage.
+- Scene transitions and motion.
+- Narration through OpenAI TTS or ElevenLabs.
+- Subtitle generation and SRT sidecars.
+- Background music mixing and ducking under narration.
+- MP4 output via FFmpeg.
 
-The current Screenwright implementation exposes record_tutorial and record_presentation_demo. For this campaign use record_tutorial as the default because the deliverable must be a real website screen recording, not a slide deck or mock application.
+Do not use slide-only output. Every video must have `demo.steps` that open and operate the real PolyCop website. Do not use the mock-app stage for product evidence. The only non-website visuals permitted are the supplied editorial title and closing cards in campaigns/polycop/assets/.
 
-Verify that record_tutorial supports:
-- Real Playwright navigation and interactions.
-- caption for the short on-screen subtitle.
-- narration for the separate spoken line.
-- TTS via OpenAI or ElevenLabs.
-- burnIn and SRT sidecar output.
-- MP4 export through FFmpeg.
+If the MCP tool is unavailable, stop and fix/verify the Screenwright connection. Do not substitute fabricated product screenshots or a recreated dashboard.
 
-Inspect the real source code and current MCP schema. Do not rely only on this prompt if the repository has changed.
+## 2. VIDEO SPECS
 
-## C. Voice-over and subtitle direction
+For each of the three videos:
+- Duration: 35–40 seconds. Aim for approximately 38–39 seconds.
+- Resolution: 1920 × 1080.
+- Aspect ratio: 16:9.
+- Frame rate: 30 FPS.
+- Container: MP4.
+- Video codec: H.264, yuv420p.
+- Audio: AAC.
+- Voice: natural English dubbing, calm research/documentary delivery.
+- Subtitles: short English captions, visible and synchronized with the matching narration.
+- Music: subtle, original ambient instrumental bed, low volume and ducked under speech.
+- Transitions: built-in Screenwright scene transitions, restrained fades and gentle movement. Avoid flashy wipes, aggressive zooms and excessive effects.
+- Main footage: actual PolyCop website operated by Playwright.
 
-Use a natural, measured English documentary/research voice. Do not sound like an advertisement, hype reel, or synthetic corporate explainer.
+Use the supplied title and closing SVGs:
+- Part 1: campaigns/polycop/assets/part-01-open.svg and part-01-close.svg
+- Part 2: campaigns/polycop/assets/part-02-open.svg and part-02-close.svg
+- Part 3: campaigns/polycop/assets/part-03-open.svg and part-03-close.svg
 
-Preferred initial TTS:
-- provider: openai
-- model: gpt-4o-mini-tts
-- voice: onyx
-- speed: 1.03
-- tailPadMs: 180 to 250, if supported
+These are editorial cards only, not product evidence. Actual PolyCop footage must occupy the central majority of each video.
 
-Use a supported configured alternative only if OpenAI TTS is unavailable. Check whether the environment variable exists without printing its value. Never include any API key in generated files, terminal output, screenshots, or commits.
+## 3. SCREENWRIGHT PRESENTATION SETTINGS
 
-Each recording step must separate:
-- caption: short, readable subtitle, ideally one line.
-- narration: the fuller spoken sentence for dubbing.
+Use the exact current MCP schema read from src/index.js. Recommended configuration:
 
-Do not use the full voice-over paragraph as the subtitle. This creates dense, difficult-to-read captions.
+```json
+{
+  "size": { "width": 1920, "height": 1080 },
+  "layout": {
+    "mode": "demo-fullscreen",
+    "overlay": "caption-only",
+    "demoCoverage": 1,
+    "demoFit": "contain",
+    "syncToDemo": true,
+    "demoLoop": false,
+    "protectDemo": true,
+    "pauseDemoDuringNonDemo": true,
+    "technicalFullscreen": true,
+    "safeArea": { "top": 64, "bottom": 118 },
+    "defaultSceneDurationMs": 4200
+  },
+  "brand": {
+    "name": "PolyCop",
+    "mark": "P",
+    "tag": "Wallet Research",
+    "colors": {
+      "primary": "#102033",
+      "accent": "#70F7C0",
+      "ink": "#F5FAF8",
+      "muted": "#AFC2BE",
+      "paper": "#0A1523",
+      "background": "#07121F",
+      "dark": "#060B14",
+      "captionBg": "rgba(2,8,20,.90)",
+      "captionColor": "#FFFFFF"
+    }
+  },
+  "tts": {
+    "provider": "openai",
+    "model": "gpt-4o-mini-tts",
+    "voice": "onyx",
+    "speed": 1.03,
+    "tailPadMs": 180
+  },
+  "music": {
+    "volumeDb": -26,
+    "duck": true
+  }
+}
+```
 
-## D. Exact duration control
+The brand palette is an editorial production palette, not a claim that these are PolyCop's official brand specifications. Use the actual PolyCop product interface unaltered in the browser recording.
 
-Target output is exactly 30.0 seconds per video, not an approximate 30 seconds.
+Music configuration without a supplied file or generation prompt uses Screenwright's built-in synthesized ambient bed. Keep it subtle. Do not fetch or use copyrighted commercial music.
 
-Screenwright's record_tutorial duration is determined by browser action time, dwell times, and TTS clip durations. It does not provide a guaranteed fixed-duration mode. Therefore:
+OpenAI TTS requires the local environment key. Use the .mcp.json already ignored by Git. Never print, expose or commit the key. Before running, check only whether the key exists; do not display the value. If TTS is not configured, stop and report the requirement rather than exporting silent videos.
 
-1. Draft voice-over to approximately 48–56 words per video.
-2. Pre-synthesize or test the narration to measure actual audio length.
-3. Keep the complete spoken narration finished before the final 1.5-second closing hold.
-4. Record a timing pass and inspect Screenwright's returned durationMs.
-5. Adjust the script and dwell times before making the final take.
-6. Use FFmpeg to pad a short, complete take or trim only silent tail frames to exactly 30.0 seconds.
-7. Never truncate an active spoken sentence to hit the duration.
-8. If narration or interaction time exceeds 30 seconds, shorten/re-time and re-record instead of accelerating speech unnaturally.
-9. Verify the final audio end time and the SRT cue end times are at or before 30 seconds.
-10. Run ffprobe (if available) to verify duration, dimensions, frame rate, codec and audio stream.
+## 4. TIMELINE DESIGN — 38–39 SECOND TARGET
 
-Do not claim exact 30 seconds until metadata verification passes.
+Build each video using five scenes:
+1. Opening card: 4.2 seconds, supplied SVG, no long narration.
+2. Actual PolyCop demo scene A: approximately 20–22 seconds, stage.kind = "demo".
+3. Actual PolyCop demo scene B: approximately 5 seconds, stage.kind = "demo".
+4. Actual PolyCop demo scene C: approximately 5 seconds, stage.kind = "demo".
+5. Closing card: 4.2 seconds, supplied SVG.
 
-## E. PolyCop data integrity
+The first demo scene is stretched to the actual recorded browser-demo duration by Screenwright's presentation timeline logic. The later demo scenes continue the same persistent real browser recording while changing the spoken line and subtitle. This is how the video maintains several synchronized narration/caption sections without switching to a mock interface.
 
-Before building selectors or recording:
-1. Open the live PolyCop page using Playwright.
-2. Wait for the rendered UI and data to load.
-3. Inspect visible labels, DOM, buttons, links, inputs, tooltips and validation.
-4. Confirm every selector against the live DOM.
-5. Capture actual screenshots and a timestamped evidence note.
-6. Record the data retrieval timestamp in UTC.
-7. Use public wallet addresses only.
+Aim for:
+- opening 4.2s
+- continuous actual website demo 20–22s
+- two short continuation scenes of approximately 4.2–5.0s each
+- closing 4.2s
 
-Never infer a metric definition from its label alone when a tooltip or product explanation is available. Never invent missing values, results, transaction history, filters or wallet characteristics.
+Total target: approximately 37–40 seconds. Inspect actual returned durationMs. If any narration clip extends the timeline, tighten wording or adjust scene durations; never cut speech to force a duration.
 
-## F. Continuity contract — all three videos
+Each demo scene must have:
+- `stage: { "kind": "demo" }`
+- a short `caption`
+- a separate full `narration`
+- an appropriate `durationMs`
 
-Treat the three videos as one mini research series.
+Use short subtitles, not a verbatim full paragraph. Keep each caption to one concise line where possible.
 
-- Part 1 compares two public wallets using the same leaderboard metrics.
-- At the end of Part 1, select one candidate for further inspection and record its exact public address.
-- Part 2 must use that same wallet address. Do not quietly switch to a different wallet.
-- Part 2 inspects recent activity and available trading characteristics.
-- Part 3 must use the exact same wallet address in Copy Backtest.
-- Part 3 must disclose the starting capital, copy percentage, slippage assumption and any filters actually applied.
-- Capture one consistent data snapshot or clearly disclose timestamps if the data changes between recordings.
-- Use the same wallet label and short address across all files, videos and captions.
-- Describe the wallet as a research candidate or shortlist entry, not as a guaranteed winner or investment recommendation.
+## 5. VOICE-OVER STYLE
 
-## G. Safety and forbidden actions
+Use a natural, measured, confident English voice. It should sound like a creator explaining research to another trader, not a commercial voice-over.
 
-This is an educational historical-data demonstration.
+Avoid:
+- exaggerated emphasis
+- generic "game changer" or "revolutionary" language
+- empty product praise
+- fast speech
+- robotic list reading
 
-Never connect a wallet, enter private keys, sign transactions, place orders, execute live trades, deposit funds or move assets. Do not access private account data. Do not bypass authentication or anti-bot protections. If the public page blocks automation or requires authentication, stop and ask for a manual, user-controlled route.
+Preferred OpenAI voice: onyx. Keep speed around 1.00–1.03. Listen to the smoke test and adjust if the voice sounds too artificial. TTS is generated from each scene's `narration`; on-screen subtitles are taken from `caption`.
 
-Only use the actual Run Simulated Copy action on the Copy Backtest page after confirming it is a historical simulation and the input assumptions are understood.
+## 6. LIVE PRODUCT INSPECTION — MUST PRECEDE RECORDING
 
-## H. Visual direction
+Open the website in Playwright and wait for the JavaScript application to render.
 
-- 1920 × 1080, 16:9, 30 FPS, H.264 MP4.
-- Actual PolyCop website is the main footage.
-- Keep the website readable; avoid browser chrome if the Playwright page recorder captures the page cleanly.
-- Use slow, deliberate pointer/hover/scroll actions.
-- Do not cover important metrics with subtitles.
-- Use restrained focus effects only when tied to the real displayed field.
-- No stock footage, mock dashboards, generated wallet cards, or made-up charts.
-- Keep music off by default. Clear narration and readable UI matter more than a music bed.
-- Opening subtitle begins with @PolyCop_Trader and Part 01/03, Part 02/03 or Part 03/03.
-- Closing subtitle includes the relevant PolyCop URL and campaign disclosure.
+PolyCop may return a JavaScript-required shell to non-browser readers. Do not rely on web search snippets for live wallet values.
 
-## I. Final deliverables
+For every page:
+1. Inspect the live DOM, visible labels, rows, inputs, buttons and tooltips.
+2. Capture a screenshot for evidence.
+3. Determine the actual CSS/text selectors from the live DOM.
+4. Wait for the specific row or result element, not a blind fixed sleep.
+5. Use `networkIdle:false` where persistent connections prevent network idle.
+6. Do not guess selectors or infer missing metrics.
+7. Record the UTC timestamp of each data snapshot.
 
-For each part, save:
-- MP4.
-- SRT.
-- Actual screenshots used as evidence.
-- Recording steps JSON.
-- A short evidence report containing wallet address, metrics visible, timestamp, settings and any caveats.
-- Final X caption based on campaigns/polycop/CAPTIONS.md.
+If the page cannot render or automation is blocked, stop. Do not bypass anti-bot, access restrictions or authentication. Use a user-controlled manual recording route and document the blocker.
 
-After each recording, play the complete exported MP4 and inspect it. Do not publish automatically.
+## 7. THREE-PART CONTINUITY — SAME WALLET
 
-## J. Reporting
+The three videos form one research sequence:
 
-Report:
-- The exact files created.
-- Whether TTS was configured and which provider was used.
-- Actual video duration and technical metadata.
-- Whether the audio ends naturally.
-- Whether SRT timing matches the final video.
-- Which live PolyCop interactions were demonstrated.
-- Any unavailable metric or failed step.
-- Whether the same wallet was preserved across all three parts.
+- Part 1: compare two public wallets and choose one candidate for deeper research based on visible evidence.
+- Part 2: use the exact same candidate wallet from Part 1 and inspect its recent activity, market characteristics, strengths and risks.
+- Part 3: use that exact wallet address in Copy Backtest and show the real assumptions and actual returned simulation result.
 
-Do not state that a video is complete when it is only a draft or the final file has not been verified.
+Create a continuity file after Part 1:
+`polycop-production/research/selected-wallet.md`
+
+It must contain the exact public wallet address, short label, UTC data timestamp and reason it was selected for further research. Parts 2 and 3 must read this file. If the address is missing, stop rather than select another wallet.
+
+## 8. DATA ACCURACY
+
+For Part 1, collect actual visible values for both wallets where available:
+- wallet short address
+- All PnL
+- Copy PnL
+- Win Rate
+- Slip
+- Rec 20 PnL
+- Rec 20 WR
+- Rec 20 Slip
+- additional metrics only if needed and visible
+
+For Part 2, inspect the same wallet:
+- Rec 20 PnL, Rec 20 WR, Rec 20 Slip
+- Markets
+- PNL/VOL
+- Avg Invest
+- Hedged
+- any actual trade or PnL curve view that the website exposes
+
+For Part 3, capture:
+- exact target address
+- Initial Capital
+- Copy Percentage
+- Slippage Loss
+- price and transaction limits used
+- exposure limits used
+- allowed categories and blacklist/whitelist filters if changed
+- Recent N Transactions setting if used
+- exact output fields and result returned by PolyCop
+
+Never fabricate any wallet value, market, transaction, setting, PnL, backtest result or risk observation. Do not describe a metric beyond what the label, tooltip or product documentation supports. If a field is unavailable, omit it from the video and report.
+
+## 9. SAFETY — RESEARCH ONLY
+
+- Use public wallet addresses only.
+- Do not connect a personal wallet.
+- Do not enter private keys or seed phrases.
+- Do not sign transactions.
+- Do not place live orders or execute trades.
+- Do not deposit, withdraw or transfer funds.
+- Do not click any live-trading control.
+- On Part 3, click only the actual `Run Simulated Copy` action after verifying it is the historical simulator.
+
+For backtest demonstration, use a conservative, clearly labelled illustrative setup only if the live UI accepts it and its meaning is understood. Example values in earlier planning documents are illustrative, not recommendations. Never force a value into the form if units or percentage format are unclear. Record all assumptions visibly.
+
+If the backtest takes longer than the timeline allows, wait for the actual result and use an actual screenshot of that same returned result as a later scene. Do not fake, pre-write or replace the result with a mock graphic.
+
+## 10. POST-PRODUCTION REVIEW
+
+For each rendered MP4:
+- verify duration between 35 and 40 seconds
+- verify 1920 × 1080, 16:9, 30 FPS, H.264, AAC
+- play the complete video from start to end
+- confirm the real PolyCop page is visible and readable
+- check every metric and result against the evidence screenshots
+- ensure narration is clear and not clipped
+- ensure subtitles match the corresponding spoken line
+- ensure music remains below narration and is ducked
+- confirm transitions do not cover important product values
+- confirm opening and closing cards are not counted as product evidence
+- verify the SRT is generated and its final cue ends within video duration
+
+If an output fails, fix and render again. Do not describe an unverified render as final.
+
+## 11. OUTPUT FILES
+
+Save in the local ignored production directory:
+
+```text
+polycop-production/
+  research/
+    part-01-comparison.md
+    selected-wallet.md
+    part-02-wallet-analysis.md
+    part-03-backtest.md
+  screenshots/
+    part-01/
+    part-02/
+    part-03/
+  exports/
+    polycop-video-01-wallet-comparison.mp4
+    polycop-video-02-wallet-analysis.mp4
+    polycop-video-03-copy-backtest.mp4
+  subtitles/
+    polycop-video-01-wallet-comparison.captions.srt
+    polycop-video-02-wallet-analysis.captions.srt
+    polycop-video-03-copy-backtest.captions.srt
+  reports/
+    final-quality-control.md
+```
+
+Keep all generated media, screenshots with private information, API keys, browser storage and cookies out of Git.
+
+## 12. PUBLICATION
+
+Read the final caption from campaigns/polycop/CAPTIONS.md. Check it matches the finished footage. The caption must include a PolyCop product or referral link and a natural statement that the post is part of the PolyCop rewards campaign.
+
+Do not publish automatically. After the user publishes, each individual content URL must be submitted by replying to the official campaign post.
+
+## 13. FINAL REPORT
+
+Report each video's exact duration, codecs, resolution, FPS, audio, TTS provider, background music settings, SRT path, actual page actions, evidence screenshots, data timestamp, selected wallet continuity and any caveats.
+
+Do not claim that the campaign is guaranteed to win. Do not claim a video is finished unless the MP4 exists and has passed the complete review.
