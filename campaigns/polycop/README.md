@@ -43,14 +43,14 @@ Always re-inspect the live UI before recording. Labels and availability can chan
 
 ## Video standard
 
-- Exactly 30 seconds after final quality control.
+- 35–40 seconds after final quality control, aiming for approximately 38–39 seconds.
 - 1920 × 1080, 16:9, H.264 MP4, 30 FPS.
 - Real PolyCop browser content is the main visual.
 - Natural English voice-over, separately authored from short on-screen subtitles.
 - Burned-in English subtitles plus an SRT sidecar.
-- Calm, research-led delivery. No hype music or loud promotional edits.
+- Calm, research-led English dubbing. Add subtle original ambient music, ducked under speech, and restrained scene transitions.
 - Opening frame includes @PolyCop_Trader and the relevant part number.
-- Closing frame includes the PolyCop URL and campaign disclosure.
+- Closing frame includes the PolyCop URL. Campaign participation is mentioned naturally in each X caption.
 - No mock dashboard, stock trading footage, generated statistics, or fake product interactions.
 
 ## Voice-over configuration
