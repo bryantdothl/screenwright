@@ -44,18 +44,18 @@ Only click Run Simulated Copy after confirming it triggers a historical simulati
 ## Voice-over — four separate spoken clips
 
 Clip 1:
-"The same wallet now moves from screening to a historical copy test."
+"The same wallet now moves from screening into PolyCop's historical Copy Backtest."
 
 Clip 2:
-"I'm entering the starting capital, copy percentage and slippage assumption shown on screen."
+"I set starting capital, copy percentage and the slippage assumption shown here."
 
 Clip 3:
-"Next I review the available transaction and exposure limits, then run PolyCop's simulated copy."
+"Then I check the available limits and run the simulation."
 
 Clip 4:
-"The result belongs to these settings and this historical data. It is not a live return or a forecast."
+"The output reflects these settings and historical data, not a live return or forecast."
 
-Target 48–56 words total. Measure actual TTS duration before final recording.
+Target 48–56 words total. (This narration is 48 words.) Measure actual TTS duration before final recording.
 
 ## Short on-screen captions
 
