@@ -1,92 +1,118 @@
-# PART 02/03 — DEEPER WALLET SCREENING
+# PART 02/03 — DEEPER WALLET ANALYSIS
+## 37–40 second real PolyCop screen-recorded research video
 
-Use the MASTER PRODUCTION PROMPT and the completed Part 1 continuity report. Create one 30.0-second video using the actual PolyCop Leaderboard.
+Read campaigns/polycop/prompts/00-MASTER-PRODUCTION.md and the completed Part 1 evidence report first.
 
-## Continuity requirement
+### Continuity — mandatory
 
-Use the exact same public wallet address selected at the end of Part 1. Read it from the Part 1 research report. Do not select a new wallet. If the address is missing, stop and request the correct address.
+Read:
+polycop-production/research/selected-wallet.md
 
-The viewer should understand that this is the second step in one research process: Part 1 shortlisted a wallet; Part 2 investigates the activity behind the metrics.
+Use the exact same public wallet address selected in Part 1. Do not choose another wallet. If the address or Part 1 report is missing, stop and report the missing dependency.
 
-## Page
+The narrative starts where Part 1 ended: one wallet was shortlisted for further investigation. This video examines the activity and characteristics behind that wallet.
+
+### Live product page
 
 https://polycop.fun/leaderboard
 
-Open the wallet row or detail view using actual UI controls if available. Do not assume a detail page exists; inspect the real interface first.
+### Research focus
 
-## What to inspect
+Open the actual wallet row or available detail view using real UI elements. Do not assume a detail page exists; inspect the current live interface.
 
-Prioritize the same wallet's available:
-- Rec 20 PnL.
-- Rec 20 WR.
-- Rec 20 Slip.
-- All PnL and Copy PnL for context.
-- Markets.
-- PNL/VOL.
-- Avg Invest.
-- Hedged.
-- PnL Curve if actually available in the live UI.
+Review the same wallet's available:
+- Rec 20 PnL
+- Rec 20 WR
+- Rec 20 Slip
+- All PnL and Copy PnL for context
+- Markets
+- PNL/VOL
+- Avg Invest
+- Hedged
+- PnL Curve or recent trade detail only if the live UI actually exposes it
 
-Use original product labels. Read tooltips or product explanations before assigning a detailed meaning to a metric. If a field is not available in the selected wallet's view, do not invent it or replace it with unrelated data.
+Read visible tooltips/help text before explaining unfamiliar fields. Preserve the product's original labels. If a field is not available for this wallet, omit it instead of inventing a value.
 
-The purpose is to show the difference between a headline leaderboard metric and the activity that sits behind it.
+Identify:
+- one evidence-supported characteristic or strength
+- one evidence-supported risk, inconsistency or limitation
+- what the metrics cannot establish
 
-## Voice-over — four separate spoken clips
+A recent 20-trade sample is limited. Do not claim it establishes a durable win rate or predicts the next trade.
 
-Clip 1:
-"Part one shortlisted this wallet. Now I'm checking the activity behind its leaderboard score."
+Save exact values, UTC timestamp and screenshot references in:
+polycop-production/research/part-02-wallet-analysis.md
 
-Clip 2:
-"I look at recent 20-trade PnL, win rate and slippage."
+### Narration and subtitles
 
-Clip 3:
-"Then I review its markets, average investment and hedged status where available."
+Scene A narration:
+"I'm continuing with the exact wallet shortlisted in part one. I check its latest twenty-trade PnL, win rate and slippage, then compare the recent record with the broader leaderboard performance."
 
-Clip 4:
-"That adds context, but it cannot tell us what the wallet will do next."
+Scene A caption:
+"The same wallet. A closer review."
 
-Target 48–56 words total. (This narration is 50 words.) Measure actual TTS duration before final recording.
+Scene B narration:
+"Markets, PNL/VOL, Avg Invest and Hedged add trading context where available."
 
-## Short on-screen captions
+Scene B caption:
+"Review its trading characteristics"
 
-1. @PolyCop_Trader | WALLET REVIEW 02/03
-2. Same wallet. Closer inspection.
-3. Recent PnL, win rate and slippage
-4. Markets and trading characteristics
-5. Context, not a forecast
+Scene C narration:
+"Recent metrics can reveal risks, but they cannot predict the next trade."
 
-## 30-second screen plan
+Scene C caption:
+"Context, not a forecast"
 
-00:00–00:03 — Show the same shortlisted wallet and opening subtitle 02/03.
+Use natural English dubbing, not a commercial read. Short subtitle captions must remain separate from the full narration.
 
-00:03–00:09 — Focus its recent 20-trade metrics. Show exact field labels and actual values.
+### Screen recording shot list
 
-00:09–00:15 — Review All PnL, Copy PnL and slippage to connect with Part 1.
+Use the same wallet address from Part 1 throughout.
 
-00:15–00:23 — Show Markets, PNL/VOL, Avg Invest, Hedged or PnL Curve only where the live product exposes them.
+Build the real browser demo to approximately 20–22 seconds:
+1. Navigate to the actual leaderboard and locate the selected wallet using its exact public address.
+2. Show the selected address so viewers know the subject is unchanged.
+3. Focus Rec 20 PnL, Rec 20 WR and Rec 20 Slip.
+4. Return to All PnL, Copy PnL, Win Rate and Slip briefly to connect with Part 1.
+5. Inspect Markets, PNL/VOL, Avg Invest and Hedged where these appear for this wallet.
+6. Focus on the evidence-supported characteristic and risk identified in the research note. Do not cover values with graphic overlays.
 
-00:23–00:27 — Return to the wallet identity so the audience can see this is still the Part 1 candidate.
+Do not show fields that are not actually present. Do not switch to a different wallet because a more visually interesting row appears.
 
-00:27–00:30 — Closing subtitle: "Next: test the same wallet in Copy Backtest" and https://polycop.fun/copy-backtest.
+### Screenwright production call
 
-Adjust timings to the actual page and voice-over duration. Do not rush through illegible data.
+Use `record_presentation_demo` with a real PolyCop Playwright demo and the same persistent browser recording across the demo scenes.
 
-## Recording instructions
+Output:
+polycop-production/exports/polycop-video-02-wallet-analysis.mp4
 
-Use Screenwright record_tutorial. Keep the real PolyCop page as the visual source. Use verified live selectors. Use short subtitles in caption and full spoken lines in narration. Enable configured TTS, burn subtitles into the MP4, and export SRT.
+SRT:
+polycop-production/subtitles/polycop-video-02-wallet-analysis.captions.srt
 
-Do not execute any trade, connect a wallet, or expose user credentials.
+Scenes:
+1. 4.2-second opening card: campaigns/polycop/assets/part-02-open.svg.
+2. Demo scene A, stage.kind="demo", caption/narration Scene A, target 20 seconds.
+3. Demo scene B, stage.kind="demo", caption/narration Scene B, target 5 seconds.
+4. Demo scene C, stage.kind="demo", caption/narration Scene C, target 5 seconds.
+5. 4.2-second closing card: campaigns/polycop/assets/part-02-close.svg.
 
-## Output
+Use master prompt settings: 1920x1080, demo-fullscreen, contain fit, real website visible, OpenAI TTS onyx, subtle original ambient background music at low level with ducking, burned captions and SRT. Use Screenwright's built-in restrained scene transitions.
 
-- exports/polycop-video-02-wallet-screening.mp4
-- subtitles/polycop-video-02-wallet-screening.captions.srt
-- research/polycop-video-02-wallet-screening.md
+### Final QC
+
+- Target total: 37–40 seconds.
+- Confirm the exact Part 1 wallet address is visible and unchanged.
+- Verify all figures and field names against actual screenshots.
+- Confirm the identified strength and risk are directly supported by the visible data.
+- Confirm the video's final line leads naturally into Part 3: Copy Backtest.
+- Verify narration, subtitles, music levels, MP4 technical metadata and full playback.
+
+### Output evidence
+
+- research/part-02-wallet-analysis.md
 - screenshots/part-02/
-- scripts/polycop-video-02-recording-steps.json
+- scripts/polycop-video-02-demo-steps.json
+- exports/polycop-video-02-wallet-analysis.mp4
+- subtitles/polycop-video-02-wallet-analysis.captions.srt
 
-The evidence report must cite the same exact wallet address as Part 1 and record the visible metrics and UTC retrieval time.
-
-## Final X caption
-
-Use the Part 2 caption from campaigns/polycop/CAPTIONS.md. Do not publish if the video switches to another wallet or implies that historical metrics predict the next trade.
+Use Part 2 caption from campaigns/polycop/CAPTIONS.md only after the wording matches the finished video. Do not publish automatically.
