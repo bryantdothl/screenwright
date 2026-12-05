@@ -1,47 +1,45 @@
 # PolyCop X Captions
 
-Three connected research posts. Publish each only after the matching real-browser recording has been reviewed and the statements match what the video actually shows.
+These are three connected, original research posts for the PolyCop rewards campaign. Publish each only after the matching real-browser recording has been reviewed and every statement matches the footage and evidence.
 
-The campaign requires original public content, a PolyCop product or referral link, a natural statement that the post is part of the PolyCop rewards campaign, and a reply to the official campaign post containing the published content URL.
+Campaign requirements from the supplied brief:
+- Publish original content on X or another public platform.
+- Include a PolyCop product link or referral link.
+- Clearly state participation in the PolyCop rewards campaign, naturally within the body of the post.
+- Include actual screenshots or recordings of product use.
+- Reply to the official campaign post with the published content URL.
+- Do not use artificial views or fake engagement. Cross-posting the same content counts as one entry.
 
 Editorial rules:
-- Do not start a caption with the project tag.
-- Do not put the tag on a standalone line.
-- Work @PolyCop_Trader naturally into the body of the caption.
-- Mention campaign participation naturally in a sentence within the caption, not as a separate labelled line.
-- Avoid generic promotion, filler, exaggerated claims and unsupported performance conclusions.
-- Do not claim a wallet is profitable to copy or suitable for copying based only on leaderboard figures.
+- Never open with @PolyCop_Trader or place it on a standalone line.
+- Integrate @PolyCop_Trader naturally in the body.
+- Do not use a separate "Disclosure:" label or a detached campaign boilerplate line.
+- Keep the voice specific, analytical and human. Avoid generic praise, filler, exaggerated claims and unsupported conclusions.
+- Never describe a wallet as guaranteed, safe, or profitable to copy based only on leaderboard metrics.
+- Use only real observed values. Add exact results after the PolyCop session has been recorded.
 
 ## Part 1 — Wallet comparison
 
-All PnL is an easy number to compare. It is not enough to judge a wallet for copy trading.
+All-time PnL is a useful starting point, but it is not a copy-trading decision by itself.
 
-I compared two public wallets on the @PolyCop_Trader leaderboard, checking All PnL against Copy PnL, then looking at win rate, slippage and the latest 20-trade figures. I wanted to see whether the headline profit tells the same story once copy-related and recent metrics are in view. One wallet moves into the next review.
+For my PolyCop rewards-campaign review, I compared two public wallets on the @PolyCop_Trader leaderboard using All PnL, Copy PnL, Win Rate and Slip, then checked Rec 20 PnL, Rec 20 WR and Rec 20 Slip. The comparison is about whether headline performance and recent activity tell a consistent story, and why one wallet deserves a closer review rather than an automatic copy.
 
 Leaderboard: https://polycop.fun/leaderboard
-
-I'm sharing this analysis as part of PolyCop's rewards campaign.
 
 ## Part 2 — Deeper wallet screening
 
-I kept the same wallet from the first video. This time, I'm looking past the headline numbers.
+Part one narrowed the review to one public wallet. In this second part of my PolyCop rewards-campaign entry, I keep that same address and examine the activity behind its leaderboard figures.
 
-On the @PolyCop_Trader leaderboard, I checked its latest 20-trade PnL, win rate and slippage, then looked at the markets it trades, average investment and hedged status where shown. These figures help describe its recent activity, but they don't tell me what the wallet will do next.
+Using the @PolyCop_Trader leaderboard, I review its recent 20-trade PnL, win rate and slippage, then check Markets, PNL/VOL, Avg Invest and Hedged where those fields are available. These details help describe the wallet's trading behaviour and potential risk areas; they do not predict its next position or guarantee that another account can reproduce its results.
 
 Leaderboard: https://polycop.fun/leaderboard
 
-This walkthrough is part of my entry in PolyCop's rewards campaign.
-
 ## Part 3 — Copy Backtest
 
-The same wallet now goes through PolyCop's Copy Backtest.
+The first video compared two wallets. The second examined the shortlisted address. To complete this PolyCop rewards-campaign review, I put that same wallet through the Copy Backtest.
 
-I entered the wallet address and set out the assumptions used in the test: initial capital, copy percentage, slippage and any filters changed. The result on screen is a historical simulation based on those inputs. It isn't a live trading return, and changing the settings can change the outcome.
-
-I used the @PolyCop_Trader Copy Backtest to examine how the selected assumptions played out against the wallet's historical activity.
+The recording shows the target address, initial capital, copy percentage, slippage assumption, filters used and the actual historical simulation output. Those inputs matter: the result belongs to that specific setup and historical dataset. It is not a live copy-trading return, and it does not guarantee future execution or performance.
 
 Copy Backtest: https://polycop.fun/copy-backtest
 
-I'm contributing this backtest walkthrough to PolyCop's rewards campaign.
-
-Before publishing Part 3, add the exact simulation result and key settings when they materially help readers interpret the output. Use only the values returned by PolyCop. Do not invent, round creatively, or leave a placeholder in the published post.
+Before publishing Part 3, check that the video visibly shows the actual result and all material assumptions. Add exact numerical outputs to the caption only when they have been verified against the PolyCop result screen. Do not invent, approximate, or leave placeholders.
