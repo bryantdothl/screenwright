@@ -7,6 +7,10 @@ Read campaigns/polycop/prompts/00-MASTER-PRODUCTION.md first. Follow it exactly.
 
 Open the series with the core copy-trading question: does a large All PnL figure tell the whole story? Demonstrate how to compare two public wallets using the same PolyCop leaderboard metrics. Carry one candidate into Part 2 without presenting it as a recommendation.
 
+### Campaign relevance
+
+This video directly covers the campaign's Wallet Analysis and Copy-trading Review themes. The poster values practical insights, genuine reach and attracting real users. Teach a repeatable comparison method rather than making a wallet recommendation. Web leaderboard footage is sufficient; Telegram is not needed in Part 1.
+
 ### Live product page
 
 https://polycop.fun/leaderboard
@@ -92,6 +96,10 @@ Scenes:
 The three demo scenes must use the same persistent recorded browser demo. The browser footage remains the central visual. The opening and closing SVGs are editorial cards only.
 
 Use 1920x1080. Use the master prompt's demo-fullscreen layout, PolyCop editorial palette, OpenAI TTS settings and quiet ducked ambient music. Built-in Screenwright scene transitions should be visible but restrained. Do not add loud music or flashy animation.
+
+### Campaign proof
+
+The actual leaderboard recording must show the real PolyCop domain, two comparable public wallets, the metrics used, and the candidate carried into Part 2. Do not add Telegram just to increase footage; the campaign permits Web alone.
 
 ### Final QC
 
