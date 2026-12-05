@@ -20,3 +20,16 @@ output/
 # Local campaign evidence and production exports
 polycop-production/
 campaigns/polycop/local/
+
+# Local credentials and MCP configuration
+.env
+.env.*
+!.env.example
+.mcp.json
+.secrets/
+.auth/
+.claude/settings.local.json
+
+# Local campaign evidence and production exports
+polycop-production/
+campaigns/polycop/local/
