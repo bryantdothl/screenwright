@@ -31,18 +31,18 @@ Choose one of the two wallets as the candidate to carry into Part 2. Explain why
 ## Voice-over — four separate spoken clips
 
 Clip 1:
-"A wallet's lifetime PnL is easy to notice, but it only tells part of the story."
+"Lifetime PnL is visible, but it doesn't show what a follower could capture."
 
 Clip 2:
-"Here I'm comparing two public wallets on PolyCop using All PnL, Copy PnL, win rate and slippage."
+"I'm comparing two PolyCop wallets on All PnL, Copy PnL, win rate and slippage."
 
 Clip 3:
-"I'm also checking the recent twenty-trade figures, because an older record can hide a change in activity."
+"Recent 20-trade results add context to the longer record."
 
 Clip 4:
-"The wallet I carry forward is a research shortlist, not a recommendation or a promise of future returns."
+"One wallet moves forward for review, not as a copy recommendation or endorsement."
 
-Target 48–56 words total. Measure actual TTS duration before final recording.
+Target 48–56 words total. (This narration is 49 words.) Measure actual TTS duration before final recording.
 
 ## Short on-screen captions
 
