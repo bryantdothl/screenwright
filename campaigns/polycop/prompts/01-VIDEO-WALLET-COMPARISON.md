@@ -62,7 +62,7 @@ TTS must be OpenAI gpt-4o-mini-tts, voice onyx, speed 1.00–1.03. Measure actua
 
 ### Screen recording shot list
 
-Build the real browser demo to approximately 20–22 seconds:
+Build the real browser demo to approximately 20–21 seconds:
 1. Navigate to the actual PolyCop leaderboard. Wait for actual wallet rows and metrics. Do not depend on networkidle if the site uses persistent connections.
 2. Frame both selected wallets in the same table view if they fit legibly.
 3. Hover or focus Wallet A's actual row and show All PnL, Copy PnL, Win Rate and Slip.
