@@ -13,14 +13,14 @@ Campaign requirements from the supplied brief:
 Editorial rules:
 - Never open with @PolyCop_Trader or place it on a standalone line.
 - Integrate @PolyCop_Trader naturally in the body.
-- Do not use a separate "Disclosure:" label or a detached campaign boilerplate line.
+- Do not add a separate labelled disclosure or a detached campaign boilerplate line.
 - Keep the voice specific, analytical and human. Avoid generic praise, filler, exaggerated claims and unsupported conclusions.
 - Never describe a wallet as guaranteed, safe, or profitable to copy based only on leaderboard metrics.
 - Use only real observed values. Add exact results after the PolyCop session has been recorded.
 
 ## Part 1 — Wallet comparison
 
-All-time PnL is a useful starting point, but it is not a copy-trading decision by itself.
+All PnL is a useful starting point, but it is not enough to assess a wallet for copy trading.
 
 For my PolyCop rewards-campaign review, I compared two public wallets on the @PolyCop_Trader leaderboard using All PnL, Copy PnL, Win Rate and Slip, then checked Rec 20 PnL, Rec 20 WR and Rec 20 Slip. The comparison is about whether headline performance and recent activity tell a consistent story, and why one wallet deserves a closer review rather than an automatic copy.
 
