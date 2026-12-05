@@ -69,7 +69,7 @@ Use natural English dubbing, not a commercial read. Short subtitle captions must
 
 Use the same wallet address from Part 1 throughout.
 
-Build the real browser demo to approximately 20–22 seconds:
+Build the real browser demo to approximately 20–21 seconds:
 1. Navigate to the actual leaderboard and locate the selected wallet using its exact public address.
 2. Show the selected address so viewers know the subject is unchanged.
 3. Focus Rec 20 PnL, Rec 20 WR and Rec 20 Slip.
