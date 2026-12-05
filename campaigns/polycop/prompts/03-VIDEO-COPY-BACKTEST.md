@@ -14,6 +14,10 @@ This is the final step of the series:
 2. Part 2 examined the same shortlisted wallet's recent activity and characteristics.
 3. Part 3 tests that same wallet against historical activity using PolyCop's Copy Backtest.
 
+### Campaign relevance
+
+This video covers Copy-trading Review and Product Tips by demonstrating the historical Copy Backtest, its assumptions and actual returned output. The campaign permits Web alone; Telegram is not required here. Do not show Telegram live-copy execution because this video is specifically about a historical simulation.
+
 ### Live product page
 
 https://polycop.fun/copy-backtest
@@ -124,6 +128,10 @@ Use the master settings: 1920x1080, OpenAI TTS onyx, restrained transitions, qui
 ### Safety and no-live-trading rule
 
 Never connect a personal wallet, enter a private key, sign a transaction, place a live order, deposit funds or transfer assets. Do not click any live-trading action. Only use the verified historical simulation button.
+
+### Campaign proof
+
+The recording must show the actual PolyCop domain, same public wallet as Parts 1–2, the real form fields, the chosen settings and the actual returned result. If the result is not returned or cannot be read, do not claim the video is complete.
 
 ### Final QC
 
